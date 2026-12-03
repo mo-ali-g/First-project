@@ -10,8 +10,10 @@ section {
     padding: 80px 20px;
     text-align: center;
 }
+
 b {
-    color: #2ecc71; /* Green indicator for "متصل" */
+    color: #2ecc71;
+    /* Green indicator for "متصل" */
     font-weight: bold;
 }
 
@@ -30,6 +32,7 @@ button {
 button:hover {
     background-color: #2563eb;
 }
+
 .agents {
     display: flex;
     justify-content: center;
@@ -62,34 +65,33 @@ button:hover {
 
 
 @media (max-width: 768px) {
-  .agent-card {
-    display: none;
-  }
+    .agent-card {
+        display: none;
+    }
 }
 
 
 
 
+.agent-image {
+    border-radius: 50%;
+    bottom: 11px;
+}
 
 
 
 
-
-  dialog#box-world {
+dialog#box-world {
     padding: 0;
     border: none;
     max-height: 100vh;
-    margin: 0 0 0  auto ; 
+    margin: 0 0 0 auto;
     height: 100vh;
-  }
+}
 
 
-  
-  .stage {
+
+.stage {
     width: 250px;
     background: #f4f4f4;
-  }
-
-
-
-
+}

@@ -5,16 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>محمد علي | مطور ويب</title>
-    <link rel="stylesheet" href="./css/style.css?v=2">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+<style>
+    .sun {
+    font-size: 80px;
+    text-align: center;
+    animation: float 0.9s ease-in-out infinite; /* الاسم · المدة · النعومة · كرر للأبد */
+}
 
-<body>
+@keyframes float {
+    0%, 100% { transform: translateY(0); } /* البداية والنهاية */
+    50% { transform: translateY(-19px); }  /* المنتصف: للأعلى */
+}
+</style>
+<body id="home">
     <!-- الشريط العلوي (Navbar) -->
     <header class="navbar">
         <a href="./index.html">
             <img src="./imgs/title.png" id="img" width="100" alt="شعار الموقع">
         </a>
-
         <nav class="nav-links">
             <a href="#home">الرئيسية</a>
             <a href="#about">من أنا</a>
@@ -22,16 +32,13 @@
             <a href="#money">شراء</a>
             <a href="#projects">أعمالي</a>
             <a href="#contact">تواصل معي</a>
-            <a href="./Support.html">الدعم الفني </a>
+            <a href="./Support.html">الدعم الفني</a>
             <a href="https://alidevhub.com" target="_blank" rel="noopener noreferrer">موقع علي</a>
         </nav>
-
-        <!-- القائمة الجانبية (Popover) تم إغلاق الوسوم التالفة هنا -->
-        <div id="box-world" popover style="margin: 0; inset: 0 0 0 auto; width: 320px; max-width: 85vw; height: 100dvh; overflow-y: auto; border: none; padding: 20px; box-sizing: border-box; box-shadow: -4px 0 15px rgba(0,0,0,0.15); background: #fff; font-family: system-ui, sans-serif;"></div>
     </header>
 
     <!-- الواجهة الرئيسية (Hero Section) -->
-    <section id="home" class="hero">
+    <section class="hero">
         <div class="hero-container">
             <!-- الجانب الأيمن: النصوص والأزرار -->
             <div class="hero-content">
@@ -45,7 +52,7 @@
             </div>
             <!-- الجانب الأيسر: الصورة المحددة -->
             <div class="hero-image-area">
-                <a href="./index.html#projects">
+                <a href="#projects">
                     <img src="./imgs/html.png" alt="صورة محمد علي">
                 </a>
             </div>
@@ -82,7 +89,7 @@
 
     <!-- قسم الخدمات والباقات (Services) -->
     <section id="services" class="section">
-        <h2 class="section-title">ما الذي <b>أقدمه</b></h2>
+        <h2 id="money" class="section-title">ما الذي <b>أقدمه</b></h2>
         <div class="grid-3">
             <div class="card">
                 <h3>تصميم الواجهات (UI/UX)</h3>
@@ -97,9 +104,8 @@
                 <p>تسريع المواقع الحالية وتحسين ظهورها في محركات البحث لضمان أفضل تجربة.</p>
             </div>
         </div>
-        
-        <div id="money" class="money" style="text-align: center; margin-top: 30px;">
-            <a href="./money.html" class="btn-primary" style="background-color: black; color: white; margin: 0 5px;">🗿باقة فضية</a>
+        <div class="money" style="text-align: center; margin-top: 30px;">
+            <a href="./money.html" class="btn-primary" style="background-color: black; color: white; margin: 0 5px;">🗿 باقة فضية</a>
             <a href="./money.html" class="btn-primary" style="background-color: black; color: white; margin: 0 5px;">باقة ذهبية</a>
         </div>
     </section>
@@ -108,14 +114,13 @@
     <section id="projects" class="section">
         <div id="xxx">
             <h2 class="section-title">أحدث <b>أعمالي</b></h2>
-            
             <!-- المجموعة الأولى من المشاريع -->
             <div class="grid-3">
                 <!-- المشروع الأول -->
                 <div class="project-card" style="background-color: black;">
                     <a href="First-project/games/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
                         <div class="project-img">
-                            <img src="./imgs/Screenshot 2026-11-28 162422.png" width="855" height="200" alt="موقع ألعاب">
+                            <img src="./imgs/Screenshot 2026-11-28 162422.png" width="600"  alt="موقع ألعاب">
                         </div>
                     </a>
                     <div class="project-info">
@@ -123,22 +128,24 @@
                         <p>سجل دخول واختر لعبة</p>
                     </div>
                 </div>
+
                 <!-- المشروع الثاني -->
                 <div class="project-card">
                     <a href="./f2-project/roaa.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
                         <div class="project-img">
-                            <img src="./imgs/Screenshot 2026-11-28 161803.png" width="800" height="200" alt="تطبيق تغيير الخلفيات">
+                            <img src="./imgs/Screenshot 2026-11-28 161803.png" alt="تطبيق تغيير الخلفيات">
                         </div>
                     </a>
                     <div class="project-info">
                         <h3>تطبيق تغيير الخلفيات</h3>
                     </div>
                 </div>
+
                 <!-- المشروع الثالث -->
                 <div class="project-card">
-                    <a href="./f3-project/akoad.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+                    <a href="./f4-project/py.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
                         <div class="project-img">
-                            <img src="imgs/WhatsApp Image 2026-11-28 at 7.36.37 PM.jpg" width="600" height="272" alt="موقع شرح أكواد">
+                            <img src="./imgs/WhatsApp Image 2026-11-28 at 7.36.37 PM.jpg" width="600"    alt="موقع شرح أكواد">
                         </div>
                     </a>
                     <div class="project-info">
@@ -148,54 +155,82 @@
                 </div>
             </div>
 
-            <!-- المجموعة الثانية من المشاريع الإضافية (تم إصلاح التداخل هنا بالكامل وصيغت بـ grid منفصل ومحاذٍ) -->
+            <!-- المجموعة الثانية من المشاريع الإضافية -->
             <div class="grid-3" style="margin-top: 30px;">
                 <!-- المشروع الرابع -->
                 <div class="project-card">
-                    <a href="./f3-project/index3.html" target="_blank" rel="noopener noreferrer">
+                    <a href="./f3-project/index3.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
                         <div class="project-img">
-                            <img src="./imgs/red.png" width="1000" height="399" alt="الموقع الأول الإضافي">
+                            <img src="./imgs/red.png" alt="الموقع الأول الإضافي">
                         </div>
                     </a>
                     <div class="project-info">
                         <h3>المشروع الرابع</h3>
-                        <p>اول موقع</p>
+                        <p>أول موقع</p>
                     </div>
                 </div>
+
                 <!-- المشروع الخامس -->
                 <div class="project-card">
-                    <a href="./f3-project/index4.html" target="_blank" rel="noopener noreferrer">
+                    <a href="./f3-project/index4.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
                         <div class="project-img">
-                            <img src="./imgs/d]].png" width="1000" height="399" alt="الموقع الثاني الإضافي">
+                            <img src="./imgs/d]].png" alt="الموقع الثاني الإضافي">
                         </div>
                     </a>
                     <div class="project-info">
                         <h3>المشروع الخامس</h3>
-                        <p>تاني موقع</p>
+                        <p>ثاني موقع</p>
                     </div>
                 </div>
+
+
+                <!-- المشروع الثاني -->
+                <div class="project-card">
+                    <a href="./f5-project/school.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+                        <div class="project-img">
+                            <img src="./imgs/mo2_mhm.png" style="width: 800px;"  alt="school">
+                        </div>
+                    </a>
+                    <div class="project-info">
+                        <h3 style="color: black;"   >  school</h3>
+                    </div>
+                </div>
+
             </div>
 
-        </div> <!-- إغلاق div الـ xxx الخاص بالخلفية الملونة -->
+        </div>
     </section>
 
-    <!-- قسم التواصل (Contact) -->
+    <!-- قسم تواصل معي (Contact) -->
     <section id="contact" class="section">
-        <h2 class="section-title">تواصل <b>معي</b></h2>
-        <form action="https://mo-ali-g.github.io/First-project/#services" class="contact-form" id="contactForm">
-            <input type="text" name="name" placeholder="الاسم بالكامل" required>
-            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
-            <textarea name="message"  placeholder="اكتب رسالتك هنا..." required></textarea>
-            <button type="submit" class="btn-primary">إرسال الرسالة</button>
-        </form>
-    </section>
+        <div class="container">
+            <div class="header">
+                <span>خلينا نتكلم</span>
+                <h2>تواصل معايا</h2>
+                <p>عندك مشروع في بالك أو عايز نتعاون؟ يسعدني أسمع منك!</p>
+            </div>
 
-    <!-- الفوتر -->
-    <footer>
-        <p>جميع الحقوق محفوظة © 2026 - تم التطوير بواسطة محمد علي</p>
-    </footer>
+            <div class="contact-grid">
+                <!-- نموذج الإرسال -->
+                <div class="card">
+                    <form>
+                        <div class="form-group">
+                            <label>اسمك <span>*</span></label>
+                            <input type="text" placeholder="اسمك" required>
+                        </div>
+                        <div class="form-group">
+                            <label>إيميلك <span>*</span></label>
+                            <input type="email" placeholder="example@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>الموضوع <span>*</span></label>
+                            <input type="text" placeholder="تعاون في مشروع" required>
+                        </div>
+                        <div class="form-group">
+                            <label>الرسالة <span>*</span></label>
+                            <textarea placeholder="أخبرني عن مشروعك..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">إرسال الرسالة</button>
+                    </form>
+                </div>
 
-    <script src="./javascript/app.js"></script>
-</body>
-
-</html>
