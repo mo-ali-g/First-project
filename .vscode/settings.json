@@ -1,4 +1,7 @@
 {
     "liveServer.settings.port": 5501,
-    "liveServer.settings.useLocalIp": true
+    "liveServer.settings.useLocalIp": true,
+    "liveServer.settings.fullReload": true,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 500
 }

@@ -73,7 +73,6 @@ body {
 @media (max-width: 890px) {
   .hero-container {
     flex-direction: column-reverse;
-    /* الصورة تظهر بالأعلى والنص بالأسفل في الموبايل */
     text-align: center;
   }
 
@@ -83,6 +82,9 @@ body {
 
   .hero-image-area img {
     background-color: rgba(255, 0, 0, 0);
+  }
+  #csc{
+    width: 700px;
   }
 }
 

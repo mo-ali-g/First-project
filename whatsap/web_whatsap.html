@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/web_whatsap.css">
+  <title>WhatsApp</title>
+</head>
+
+<body>
+  <h4>رسالة 1</h4>
+    <a href="./whatsap.html"><button type="button"  style="background-color: rgb(255, 255, 255);  border: none;  width: 100px; color: #000;  "  > اسامة </button>
+  </a>
+      <div class="names">
+  </div>
+  <!-- الشريط العلوي -->
+  <div class="header">
+    <div class="user-info">
+
+      <div class="name">
+        <!-- كود HTML -->
+        <div class="avatar" style="background-color:rgb(149, 212, 0);">م</div>
+        <p> محمد أحمد</p>
+
+
+      </div>
+      <div class="status" id="wad"    style="color: rgb(11, 255, 174);">متصل الآن</div>
+    </div>
+  </div>
+
+  <!-- منطقة المحادثة -->
+  <div class="chat">
+    <div class="day" style="text-align: center; background-color: #ffffff; border-radius: 50;">اليوم</div>
+
+    <div class="msg msg-other">
+      <p>السلام عليكم يا صاحبي، عامل إيه النهارده؟</p>
+      <span class="time">4:30 م</span>
+    </div>
+
+    <div class="msg msg-me">
+      <p>وعليكم السلام يا محمد، الحمد لله بخير.. أنت أخبارك إيه؟</p>
+      <span class="time">4:31 م <span class="ticks">✓✓</span></span>
+    </div>
+
+    <div class="msg msg-other">
+      <p>كله تمام الحمد لله، قولي خلصت المشروع اللي كنت شغال عليه؟</p>
+      <span class="time">4:32 م</span>
+    </div>
+
+    <div class="msg msg-me">
+      <p>أيوه قربت أخلصه، فاضل بس شوية تعديلات بسيطة في التصميم</p>
+      <span class="time">4:33 م <span class="ticks">✓✓</span></span>
+    </div>
+
+    <div class="msg msg-other">
+      <p>ما شاء الله عليك! ابعتلي أشوفه لما تخلص</p>
+      <span class="time">4:34 م</span>
+    </div>
+
+    <div class="msg msg-me">
+      <p>حاضر أول ما أرفعه هبعتلك اللينك علطول</p>
+      <span class="time">4:35 م <span class="ticks">✓✓</span></span>
+    </div>
+
+    <div class="msg msg-other">
+      <p>تمام يا بطل، وبالمناسبة فاضي النهارده بالليل ننزل نقعد سوا؟</p>
+      <span class="time">4:36 م</span>
+    </div>
+
+    <div class="msg msg-me">
+      <p>أكيد فاضي، نتقابل الساعة 8 عند القهوة؟</p>
+      <span class="time">4:37 م <span class="ticks">✓✓</span></span>
+    </div>
+
+    <div class="msg msg-other latest">
+      <p>اتفقنا يا غالي، أشوفك هناك إن شاء الله 👍</p>
+      <span class="time">4:38 م</span>
+    </div>
+  </div>
+    <div class="msg msg-me">
+    <p id="aa"></p>
+    </div>
+    <div class="msg msg-other"   >
+      <p  id="vvv" ></p>
+    </div>
+  <!-- الإنبوت مثبت في الأسفل -->
+  <form class="bottom-bar">
+    <label for="message-input" class="visually-hidden">اكتب رسالة</label>
+    <input id="message-input" type="text" placeholder="اكتب رسالة...">
+    <button type="reset">إرسال</button>
+
+    <button  type="button" id="mm"  > 😀</button>
+    <br>
+    <button type="button" id="qq">😁</button>
+  </form>
+
+
+
+
+
+
+
+  <script>
+
+
+
+
+  document.querySelector("#mm").addEventListener("click", function () {
+    document.getElementById("aa").textContent = "😁";
+    document.getElementById("vvv").textContent = " انا همشي سلام";
+    document.querySelector("#wad").style.color = "red";
+    document.getElementById("wad").textContent = "اخر الظهور كان قريبا";
+
+
+
+
+  });
+
+
+
+  document.querySelector("#qq").addEventListener("click", function () {
+    document.getElementById("aa").textContent = "😁";
+  document.getElementById("vvv").textContent = " انا همشي سلام";
+    document.querySelector("#wad").style.color = "red";
+    document.getElementById("wad").textContent = "اخر الظهور كان قريبا";
+
+
+
+  });
+
+</script>
+
+
+</body>
+
+</html>

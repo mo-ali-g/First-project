@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>whatsap</title>
+    <link rel="stylesheet" href="../css/web_whatsap.css">
+</head>
+<body>
+    
+<br><br><br><br><br>
+    <div class="msg msg-other">
+      <p>السلام عليكم يا صاحبي، عامل إيه النهارده؟</p>
+      <span class="time">1:20 م</span>
+    </div>
+
+<button  type="button" id="ss" ><h1>مين دة </h1></button>
+
+    <script>
+
+
+
+        let bb = ` هل "اسامة" جهة اتصل`
+
+        
+
+    document.querySelector("#ss").addEventListener("click", function () {
+        let zz = confirm(bb);
+        if(zz === false){
+            alert(`تم حظر "اسامة " `)
+            location.href = "./web_whatsap.html";
+        }
+    else if (zz === true){
+                  document.writeln(`
+                      <link rel="stylesheet" href="../css/web_whatsap.css">
+
+                      <title>whatsap</title>
+
+<br><br><br><br><br>
+    <div class="msg msg-other">
+      <p id="oo">السلام عليكم يا صاحبي، عامل إيه النهارده؟</p>
+      <span class="time">1:20 م</span>
+    </div>
+    <div class="msg msg-me">
+      <p id="aa"></p>
+    </div>
+      <form class="bottom-bar">
+    <input id="imput" type="text" placeholder="اكتب رسالة...">
+    <button type="button" id="sendBtn">إرسال</button>
+      </form>
+<script src="../javascript/watsab.js"><\/script>`);
+
+      }
+
+});
+</script>
+</body>
+</html>

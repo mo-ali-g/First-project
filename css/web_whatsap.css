@@ -1,0 +1,101 @@
+* {
+   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #efeae2; /* لون خلفية الواتس */
+}
+
+/* الشريط الأخضر فوق */
+.header {
+  background-color: #00000085;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* منطقة الرسائل */
+.chat {
+  padding: 15px;
+}
+
+/* شكل الرسائل */
+.msg-other {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: fit-content;
+  margin-bottom: 10px;
+}
+
+.msg-me {
+  background: #d9fdd3;
+  padding: 10px;
+  border-radius: 10px;
+  width: fit-content;
+  margin-right: auto; 
+  margin-bottom: 10px;
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #f0f2f5;
+  padding: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.bottom-bar input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+}
+  .avatar {
+    width: 48px;    
+    height: 48px;        
+    border-radius: 50%;    
+    background-color: #00a884;
+    color: #ffffff;          
+    display: flex;            
+    align-items: center;    
+    justify-content: center;
+    font-size: 20px;        
+    font-weight: bold;     
+    margin-left: 14px;     
+    flex-shrink: 0;           
+  }
+.bottom-bar button {
+  background: #008069;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+.imgs{
+  width: 100px;
+}
+#mm:hover{
+  background-color:black; 
+}
+#qq:hover{
+  background-color:black; 
+}
+#ss{
+  border: none;
+  width: 300px;
+  padding: 10PX;
+  background-color: black;
+  color: white;
+}
+#aa{
+  text-align:left;
+}
