@@ -1,113 +1,24 @@
+document.querySelector('#ht').style.display = "none";
+document.querySelector('#button').onclick = function () {
+    document.querySelector('#ht').style.display = "block";
+    let phone = document.querySelector('input[name="phone"]').value;
+    let address = document.querySelector('input[name="address"]').value;
+    if (phone === "" || address=="") {
+    console.log("");    
+    } else {
+    let cc = confirm(`الرقم: ${phone}\nالعنوان: ${address}`);
+    if (cc === false) {
+        document.querySelector('#ht').textContent = "تم الغاء الأمر ";
+        document.querySelector('#ht').style.color = "red";
 
+        document.querySelector('#ht').style.display = "block"; 
 
-document.querySelector("#red").addEventListener("click", function () {
-    document.querySelector("body").style.background = "red";
-});
+    }
 
+    }
+    console.log("تم الضغط علي الزر");
+    console.log(`${phone}:رقم التليفون:`);
 
-
-
-
-
-
-document.querySelector("#darkblue").addEventListener("click", function () {
-    document.querySelector("body").style.background = "darkblue";
-});
-
-
-document.querySelector("#crimson").addEventListener("click", function () {
-    document.querySelector("body").style.background = "crimson";
-});
-
-document.querySelector("#blue").addEventListener("click", function () {
-    document.querySelector("body").style.background = "blue";
-});
-
-document.querySelector("#skyblue").addEventListener("click", function () {
-    document.querySelector("body").style.background = "skyblue";
-});
-
-
-
-
-
-document.querySelector("#teal").addEventListener("click", function () {
-    document.querySelector("body").style.background = "teal";
-});
-
-
-
-
-
-
-document.querySelector("#green").addEventListener("click", function () {
-    document.querySelector("body").style.background = "green";
-});
-
-
-
-
-
-document.querySelector("#lime").addEventListener("click", function () {
-    document.querySelector("body").style.background = "lime";
-});
-
-
-
-
-
-document.querySelector("#yellow").addEventListener("click", function () {
-    document.querySelector("body").style.background = "yellow";
-});
-document.querySelector("#orange").addEventListener("click", function () {
-    document.querySelector("body").style.background = "orange";
-});
-
-document.querySelector("#coral").addEventListener("click", function () {
-    document.querySelector("body").style.background = "coral";
-});
-
-document.querySelector("#pink").addEventListener("click", function () {
-    document.querySelector("body").style.background = "pink";
-});
-
-
-
-
-document.querySelector("#purple").addEventListener("click", function () {
-    document.querySelector("body").style.background = "purple";
-});
-document.querySelector("#indigo").addEventListener("click", function () {
-    document.querySelector("body").style.background = "indigo";
-});
-document.querySelector("#brown").addEventListener("click", function () {
-    document.querySelector("body").style.background = "brown";
-});
-document.querySelector("#gold").addEventListener("click", function () {
-    document.querySelector("body").style.background = "gold";
-});
-
-
-
-
-
-document.querySelector("#gray").addEventListener("click", function () {
-    document.querySelector("body").style.background = "gray";
-});
-
-
-
-
-document.querySelector("#black").addEventListener("click", function () {
-    document.querySelector("body").style.background = "black";
-});
-
-
-
-
-
-
-
-document.querySelector("#white").addEventListener("click", function () {
-    document.querySelector("body").style.background = "white";
-});
+    console.log(`${ address}:العنوان`);
+    
+};

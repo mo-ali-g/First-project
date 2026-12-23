@@ -3,6 +3,7 @@ let m = prompt("عايز لغة إيه؟ (python / html / css)");
 //                       || انا فاهم معني                    
 //                               or ||معني ال 
 //  ${m}        المعني ان يدخل متغير في الجملة 
+
             if ( m === 'python'|| m === 'py' ) {
                 document.writeln("<h1>لغة Python حلوة جدًا!</h1>");
                 document.writeln(`
@@ -30,7 +31,9 @@ let m = prompt("عايز لغة إيه؟ (python / html / css)");
                         </ul>
                     </div>
                 `);
+            
             }
+
             else if (m === 'css') {
                 document.writeln("<h1>لغة CSS حلوة!</h1>");
                 document.writeln(`

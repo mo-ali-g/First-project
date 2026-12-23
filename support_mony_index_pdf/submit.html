@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="../css/submit.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرسالة</title>
+</head>
+<body>
+
+    <h1 class="h1" id="h1" style="cursor: pointer;">إرسال</h1>
+ 
+<button type="button" id="bwe" >  خروج </button>
+<script>
+    const a = document.getElementById("a") 
+    let m = document.getElementById("h1");
+    m.addEventListener("click", function () {
+        m.textContent = "تم الإرسال";
+        m.style.backgroundColor = "#4CAF50";
+        m.style.color = "white";
+        document.getElementById("bwe").style.display = "block";
+    });
+document.getElementById("bwe").addEventListener("click", function () {  
+
+
+    location.href="../index.html"
+});
+
+//display: block;
+
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

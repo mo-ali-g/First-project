@@ -1,44 +1,149 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>لوحة الألوان 🎨</title>
+    <title>JUICY - عصاير فريش</title>
     <link rel="stylesheet" href="../css/roaa.css">
 </head>
-<body>
-    <form  id="form"   >
-    
-    <div class="container">
-        <h1>🎨 اضغط على أي لون لتغيير الخلفية</h1>
-        <p class="subtitle">جميع الألوان الأساسية والمميزة</p>
-            <button type="button" id="red" class="btn">أحمر 🔴</button>
-            <button type="button" id="crimson" class="btn">قرمزي ❤️</button>
-            <button type="button" id="darkblue" class="btn">كحلي 🌌</button>
-            <button type="button" id="blue" class="btn">أزرق 🔵</button>
-            <button type="button" id="skyblue" class="btn">سماوي 🩵</button>
-            <button type="button" id="teal" class="btn">بترولي 🌊</button>
-            <button type="button" id="green" class="btn">أخضر 🟢</button>
-            <button type="button" id="lime" class="btn">ليموني 🍋</button>
-            <button type="button" id="yellow" class="btn">أصفر 🟡</button>
-            <button type="button" id="orange" class="btn">برتقالي 🟠</button>
-            <button type="button" id="coral" class="btn">مرجاني 🪸</button>
-            <button type="button" id="pink" class="btn">وردي 🌸</button>
-            <button type="button" id="purple" class="btn">بنفسجي 🟣</button>
-            <button type="button" id="indigo" class="btn">نيلي 🔮</button>
-            <button type="button" id="brown" class="btn">بني 🪵</button>
-            <button type="button" id="gold" class="btn">ذهبي 👑</button>
-            <button type="button" id="gray" class="btn">رمادي 🔘</button>
-            <button type="button" id="black" class="btn">أسود ⚫</button>
-            <button type="button" id="white" class="btn">أبيض ⚪</button>
-        
+
+<body id="home">
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">🍓 JUICY</a>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#menu">المنيو</a></li>
+                <li><a href="#wwwww" class="nav-btn">اطلب الآن</a></li>
+            </ul>
         </div>
-    </div>
-</form>
+    </nav>
 
+    <div class="container">
+        <!-- الهيدر وصورة الفراولة -->
+        <header class="hero-section">
+            <div class="hero-text">
+                <span class="badge">🍓 طازة 100% بدون مواد حافظة</span>
+                <h1 id="h1">عصاير فريش</h1>
+                <p class="subtitle">اختار عصيرك المفضل من المنيو واطلبه يوصلك ساقع وفريش لحد باب البيت!</p>
+            </div>
+            <img id="img"
+                src="https://png.pngtree.com/png-vector/20250513/ourmid/pngtree-fresh-strawberry-smoothie-image-png-image_16274901.png"
+                alt="عصير فراولة فريش">
+        </header>
 
+        <!-- الفورم بيضم المنيو وبيانات الطلب مع بعض -->
+        <form id="order-form">
+            <section id="menu" class="menu-section">
+                <h2 class="section-title">اختار عصيرك المفضل 🥤</h2>
+                <div class="juices-grid">
 
+                    <label class="juice-card">
+                        <input type="radio" name="juice" value="فراولة فريش" checked>
+                        <div class="card-content">
+                            <div class="juice-icon" style="background: #ffe5ec;">🍓</div>
+                            <h3>فراولة فريش</h3>
+                            <p>فراولة بلدي طبيعية 100%</p>
+                            <span class="price">35 ج.م</span>
+                            <div class="quantity-controls">
+                                <button type="button" class="sds_plus">➕</button>
+                                <span class="qty"> </span>
+                                <button type="button" class="sds_minus">➖</button>
+                            </div>
+                        </div>
+                    </label>
 
+                    <label class="juice-card">
+                        <input type="radio" name="juice" value="مانجو عويس">
+                        <div class="card-content">
+                            <div class="juice-icon" style="background: #fff3b0;">🥭</div>
+                            <h3>مانجو عويس</h3>
+                            <p>بيوريه مانجو تقيل ومنعش</p>
+                            <span class="price">45 ج.م</span>
+                            <div class="quantity-controls">
+                                <button type="button" class="sds_plus">➕</button>
+                                <span class="qty"> </span>
+                                <button type="button" class="sds_minus">➖</button>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="juice-card">
+                        <input type="radio" name="juice" value="برتقال فريش">
+                        <div class="card-content">
+                            <div class="juice-icon" style="background: #ffedd8;">🍊</div>
+                            <h3>برتقال فريش</h3>
+                            <p>فيتامين C طبيعي معصور طازة</p>
+                            <span class="price">30 ج.م</span>
+                            <div class="quantity-controls">
+                                <button type="button" class="sds_plus">➕</button>
+                                <span class="qty"> </span>
+                                <button type="button" class="sds__inus">➖</button>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="juice-card">
+                        <input type="radio" name="juice" value="أفوكادو بالعسل">
+                        <div class="card-content">
+                            <div class="juice-icon" style="background: #d8f3dc;">🥑</div>
+                            <h3>أفوكادو بالعسل</h3>
+                            <p>طاقة وانتعاش مع عسل نحل</p>
+                            <span class="price">60 ج.م</span>
+                            <div class="quantity-controls">
+                                <button type="button" class="sds_plus">➕</button>
+                                <span class="qty"> </span>
+                                <button type="button" class="sds_minus">➖</button>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="juice-card">
+                        <input type="radio" name="juice" value="كيوي نعناع">
+                        <div class="card-content">
+                            <div class="juice-icon" style="background: #e9edc9;">🥝</div>
+                            <h3>كيوي نعناع</h3>
+                            <p>ميكس حامض ومنعش جداً</p>
+                            <span class="price">40 ج.م</span>
+                            <div class="quantity-controls">
+                                <button type="button" class="sds_plus">➕</button>
+                                <span class="qty"> </span>
+                                <button type="button" class="sds_minus">➖</button>
+                            </div>
+                        </div>
+                    </label>
+
+                    <label class="juice-card">
+                        <input type="radio" name="juice" value="بطيخ مثلج">
+                        <div class="card-content">
+                            <div class="juice-icon" style="background: #ffccd5;">🍉</div>
+                            <h3>بطيخ مثلج</h3>
+                            <p>أحلى انتعاش في حر الصيف</p>
+                            <span class="price">30 ج.م</span>
+                            <div class="quantity-controls">
+                                <button type="button" class="sds_plus">➕</button>
+                                <span class="qty"> </span>
+                                <button type="button" class="sds_minus">➖</button>
+                            </div>
+                        </div>
+                    </label>
+
+                </div>
+            </section>
+
+            <!-- كارت الطلب -->
+            <footer style="margin-top: 80px;">
+                <h2>كمل بيانات طلبك 🚀</h2>
+                <div id="wwwww" class="inputs-group">
+                    <input type="text" name="address" placeholder="📍 عنوانك بالتفصيل؟" required>
+
+                    <input type="tel" name="phone" placeholder="📱 رقم التليفون" required>
+                    <button type="reset" id="button">اطلب الآن</button>
+                    <h1  id="ht" style="color: green;"  >تم الطلب </h1>
+                </div>
+            </footer>
     <script src="../javascript/roaa.js"></script>
 </body>
+
 </html>

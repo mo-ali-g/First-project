@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In </title>
+  <style>
+
+    #sss {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: -1;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #212026;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* بطاقة تسجيل الدخول */
+    .signin-card {
+      background-color: #4f4f4f;
+      width: 390px;
+      padding: 40px 45px 45px;
+      border-radius: 24px;
+      /* الإطار/الظل الوردي أسفل ويمين البطاقة */
+      box-shadow: 4px 5px 0px 0px #c93b7b;
+    }
+
+    /* عنوان Sign in */
+    .signin-card h2 {
+      color: #ffffff;
+      text-align: center;
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    /* مجموعات حقول الإدخال */
+    .input-group {
+      margin-bottom: 20px;
+    }
+
+    .input-group label {
+      display: block;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .input-group input {
+      width: 100%;
+      height: 36px;
+      background-color: #ffffff;
+      border: 1px solid #d19cb6;
+      border-radius: 10px;
+      padding: 0 12px;
+      font-size: 15px;
+      color: #333333;
+      outline: none;
+      transition: box-shadow 0.2s ease;
+    }
+
+    .input-group input:focus {
+      box-shadow: 0 0 8px rgb(235, 62, 137);
+    }
+
+    /* زر Continue */
+    .continue-btn {
+      width: 100%;
+      height: 44px;
+      margin-top: 12px;
+      background-color: #eb3e8a;
+      color: #ffffff;
+      border: none;
+      border-radius: 101px;
+            box-shadow: 0 0 16px rgba(235, 62, 138, 0.75);
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .banner {
+      position: relative;
+      display: inline-block;
+      padding: 12px 80px;
+      color: #fff;
+      font-size: 2rem;
+      font-weight: 800;
+      z-index: 1;
+    }
+
+    .banner {
+      width: 322px;
+      transform: skewX(-30deg);
+
+      background: linear-gradient(90deg, transparent 0%, rgba(160, 20, 10, 0.85) 18%, #d62818 42%, #ff9e94 50%, #d62818 58%, rgba(160, 20, 10, 0.85) 82%, transparent 1100px);
+    }
+
+    .continue-btn:hover {
+      background-color: #d62f78;
+    }
+
+    .continue-btn:active {
+      transform: scale(0.98);
+      background-color: #000000;
+      box-shadow: none;
+    }
+
+    #gg {
+      color: rgba(255, 255, 255, 0.979);
+      text-align: center;
+      background-color: #f700ff2d;
+      border-radius: 1010px;
+    }
+
+    @media (max-width: 992px) {
+      body {
+        padding: 24px 16px;
+        min-height: 100dvh;
+      }
+
+      #sss {
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .signin-card {
+        width: 100%;
+        max-width: 420px;
+        padding: 32px 28px 36px;
+        border-radius: 20px;
+      }
+
+      .banner {
+        display: block;
+        width: 100%;
+        padding: 12px 20px;
+        margin: 0 auto 24px;
+        text-align: center;
+        font-size: 1.75rem;
+        transform: skewX(-16deg);
+        background: linear-gradient(90deg,
+            transparent 0%,
+            rgba(160, 20, 10, 0.85) 15%,
+            #d62818 42%,
+            #ff9e94 50%,
+            #d62818 58%,
+            rgba(160, 20, 10, 0.85) 85%,
+            transparent 100%);
+      }
+
+      .input-group {
+        margin-bottom: 18px;
+      }
+
+      .input-group label {
+        font-size: 15px;
+        margin-bottom: 8px;
+      }
+
+      .input-group input {
+        height: 44px;
+        font-size: 16px;
+        padding: 0 14px;
+      }
+
+      .continue-btn {
+        height: 48px;
+        font-size: 17px;
+        margin-top: 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 16px 12px;
+      }
+
+      .signin-card {
+        padding: 26px 20px 30px;
+        border-radius: 18px;
+        box-shadow: 3px 4px 0px 0px #c93b7b;
+      }
+
+      .banner {
+        font-size: 1.5rem;
+        padding: 10px 16px;
+        margin-bottom: 20px;
+        transform: skewX(-12deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="signin-card">
+    <h1 class="banner">Sign in </h1>
+    <form action="#">
+      <div class="input-group">
+        <label for="username">User name</label>
+        <input type="text" name="name" id="username"  placeholder="User name"  required >
+      </div>
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Email"  required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" placeholder="Password"  required>
+      </div>
+      <button type="submit" class="continue-btn">Continue</button>
+    </form>
+  </div>
+  <img src="../imgs/sdasdasdas.png" alt="" id="sss">
+</body>
+
+</html>

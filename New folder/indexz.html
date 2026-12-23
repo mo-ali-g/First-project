@@ -1,136 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Travelo Project</title>
-  <link rel="stylesheet" href="https://cloudflare.com" />
-  <!-- تأكد أن اسم الملف يطابق اسم ملف الـ CSS لديك -->
+  <title>3CMovies</title>
   <link rel="stylesheet" href="./stylee.css">
+      <link rel="icon" href="https://storage.googleapis.com/dealroom-images-production/2026/09/07/51696287f1d8027164db78cf0a69ce1f.png"  type="image/x-icon"> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
 </head>
-
 <body>
 
-  <header>
-    <div class="logo">
-      <span>Travelo</span>
-      <i class="fa-solid fa-plane-departure"></i>
+  <header class="navbar">
+    <!-- الشعار وأيقونة القائمة -->
+    <div class="nav-left">
+      <a href="#" class="logo">3C<span>Movies</span></a>
+      <button class="menu-btn" aria-label="Menu">
+        <i class="fas fa-bars" id="g" ></i>
+      </button>
     </div>
-    <nav>
-      <ul>
-        <li><a id="qq" href="#">Destinations</a></li>
-        <li><a id="ee" href="#">Services</a></li>
-        <li><a id="aa" href="#">About</a></li>
-        <li><a id="cc" href="#">Contact</a></li>
-      </ul>
+
+    <!-- روابط التنقل -->
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Movies</a>
+      <a href="#">TV Shows</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
     </nav>
+
+    <!-- مربع البحث وزر تسجيل الدخول -->
+    <div class="nav-right">
+      <div class="search-box">
+        <input id="eee" type="text" placeholder="Search here...">
+        <i class="fas fa-search" id="q"></i>
+        
+      </div>
+      <a href="./SINGN_IN.HTML" class="signin-btn">SIGN IN</a>
+    </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Your Journey <br> Begins With Us</h1>
-      <p>
-        Discover breathtaking destinations and create unforgettable memories with our expert travel services.
-      </p>
-      <a href="#" class="btn">Plan Your Trip</a>
-    </div>
 
-    <div class="hero-image">
-      <!-- احفظ الصورة المرفقة باسم suitcase.png بجانب ملف HTML -->
-      <img   id="mnm"   src="./hero.png" alt="Travel Suitcase">
-    </div>
-  </section>
-
-  <section class="services">
-    
-    <h2>Our Services</h2>
-
-    <div class="services-container">
-      <!-- Service 1 -->
-      <div class="service-card">
-            <img src="./AAA.png" width="90" alt="Services Image" class="services-image">
-        <i class="fa-solid fa-suitcase-rolling"></i>
-        <h3>Luggage Services</h3>
-        <p>
-          We offer comprehensive luggage services to ensure your belongings are safe and
-          secure during your travels.
-        </p>
-      </div>
-
-      <!-- Service 2 -->
-      <div class="service-card">
-            <img src="./sunset (1).png" width="90" alt="Services Image" class="services-image">
-
-        <i class="fa-solid fa-passport"></i>
-        <h3>Passport Services</h3>
-        <p>
-          We provide expert assistance with passport applications and renewals, ensuring a
-          smooth travel experience.
-        </p>
-      </div>
-
-      <!-- Service 3 -->
-      <div class="service-card">
-            <img src="./luggage.png" width="90" alt="Services Image" class="services-image">
-
-        <i class="fa-solid fa-sun"></i>
-        <h3>Sunset Views</h3>
-        <p>
-          Experience breathtaking sunset views at our exclusive locations, creating
-          memories that last a lifetime.
-        </p>
+  <!-- Main Section -->
+  <div class="container">
+    <div class="section-header">
+      <h2>NEW ITEMS OF THIS SEASON</h2>
+      <div class="arrows">
+        <i class="fas fa-arrow-left" style="color: #888;" ></i>
+        <i class="fas fa-arrow-right"></i>
       </div>
     </div>
-  </section>
-  <footer class="footer">
-    <div class="footer-container">
-      
-      <!-- الصف العلوي: الشعار والقائمة -->
-      <div class="footer-top">
-        <a href="#" class="logo">
-          <div class="logo-icon">
-            <i class="fa-solid fa-plane-departure"></i>
-            <span class="underline"></span>
-          </div>
-          <span>Travelo</span>
-        </a>
 
-        <ul class="nav-links">
-          <li><a href="#">Destinations</a></li>
-          <li><a href="#">Services</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
+    <div class="movies-grid">
+      <!-- Movie 1 -->
+      <div class="movie-card">
+        <div class="poster">
+<a href="./a.html#batman">
+          <img src="https://upload.wikimedia.org/wikipedia/ar/1/1d/Batman_The_Animated_Series_logo.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original" alt="The Lion King">
+       </a>
+        </div>
+        <div class="movie-title">batman</div>
       </div>
 
-      <!-- الخط الفاصل -->
-      <hr class="divider">
+      <!-- Movie 2 -->
+      <div class="movie-card">
+        <div class="poster">
+<a href="./a.html#nemo">
+          <img src="https://upload.wikimedia.org/wikipedia/ar/f/f2/Finding_Nemo_poster_araby.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original" alt="Meet the Robinsons">
+  
+</a>
+  
+        </div>
+        <div class="movie-title">NEMO</div>
+      </div>
 
-      <!-- الصف السفلي: العنوان، التواصل، والأيقونات -->
-      <div class="footer-bottom">
-        <div class="info-block">
-          <p>Travelo Central Office</p>
-          <p>3886 Wellington Street</p>
-          <p>Toronto, Ontario M9C 315</p>
+      <!-- Movie 3 -->
+      <div class="movie-card">
+        <div class="poster">
+  <a href="./a.html#naruto">
+
+  
+          <img src="https://upload.wikimedia.org/wikipedia/ar/4/4d/NarutoCoverTankobon22.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original" alt="Naruto">
+  </a>
+        </div>
+  
+        <div class="movie-title">Naruto</div>
+      </div>
+
+      <!-- Movie 4 -->
+      <div class="movie-card">
+        <div class="poster">
+          <a href="./a.html#spongebob">
+          <img src="https://i.pinimg.com/736x/8e/ac/5c/8eac5c6f3cbb6dcdff25341ce26bf892.jpg" alt="Soul">
+       </a>
         </div>
 
-        <div class="info-block">
-          <p>Contact Us (Central Office)</p>
-          <p>Phone: +20 123-456-789</p>
-          <p>Email: contact@travelo.com</p>
-        </div>
-
-        <div class="social-icons">
-<i class="fa-brands fa-facebook" style="color: rgb(255, 212, 59);"></i>          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-        </div>
+        <div class="movie-title">sbonsh bob</div>
       </div>
 
-    </div>
-  </footer>
+      <!-- Movie 5 -->
+      <div class="movie-card">
+        <div class="poster">
+          <a href="./a.html#tomo">
+            <img src="https://www.independentarabia.com/sites/default/files/styles/1368x911/public/article/mainimage/2025/05/23/1105183-370199280.jpg" alt="Tom and Jerry">
+          </a>
+        </div>
+        <div class="movie-title">tomo gare </div>
+      </div>
 
+      <!-- Movie 6 -->
+      <div class="movie-card">
+        <div class="poster">
+          <a href="./a.html#lionking">
+            <img src="https://upload.wikimedia.org/wikipedia/en/3/3d/The_Lion_King_poster.jpg" alt="The Lion King">
+          </a>
+        </div>
+        <div class="movie-title">The Lion King</div>
+      </div>
+
+      <!-- Movie 7 -->
+      <div class="movie-card">
+        <div class="poster">
+          <a href="./a.html#toystory">
+            <img src="https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg" alt="Toy Story">
+          </a>
+        </div>
+        <div class="movie-title">Toy Story</div>
+      </div>
+
+      <!-- Movie 8 -->
+      <div class="movie-card">
+        <div class="poster">
+          <a href="./a.html#frozen">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg" alt="Frozen">
+          </a>
+        </div>
+        <div class="movie-title">Frozen</div>
+      </div>
+
+      <!-- Movie 9 -->
+      <div class="movie-card">
+        <div class="poster">
+          <a href="./a.html#kungfupanda">
+            <img src="https://upload.wikimedia.org/wikipedia/en/7/76/Kungfupanda.jpg" alt="Kung Fu Panda">
+          </a>
+        </div>
+        <div class="movie-title">Kung Fu Panda</div>
+      </div>
+
+      <!-- Movie 10 -->
+      <div class="movie-card">
+        <div class="poster">
+          <a href="./a.html#spiderman">
+            <img src="https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png" alt="Spider-Man">
+          </a>
+        </div>
+        <div class="movie-title">Spider-Man</div>
+      </div>
+    </div>
+  </div>
+<script src="./script.js"></script>
 </body>
-
 </html>

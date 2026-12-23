@@ -1,237 +1,298 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>محمد علي | مطور ويب</title>
-    <link rel="stylesheet" href="./css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محمد علي | مطور ويب</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" href="./getDefaultAvatar.png" type="image/x-icon">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
 </head>
+
 <body id="home">
-    <!-- الشريط العلوي (Navbar) -->
-    <header class="navbar">
-        <a href="./index.html">
-            <img src="./imgs/title.png" id="img" width="100" alt="شعار الموقع">
-        </a>
-        <nav class="nav-links">
-            <a href="#home">الرئيسية</a>
-            <a href="#about">من أنا</a>
-            <a href="#services">خدماتي</a>
-            <a href="#money">شراء</a>
-            <a href="#projects">أعمالي</a>
-            <a href="#contact">تواصل معي</a>
-            <a href="./Support.html">الدعم الفني</a>
-            <a href="https://alidevhub.com" target="_blank" rel="noopener noreferrer">موقع علي</a>
-        </nav>
-    </header>
+  <header>
+    <nav>
+      <form id="ar_en">
+        <button type="button" id="ar">عربي</button>
+        <button type="button" id="en">إنجليزي</button>
+      </form>
+    </nav>
+  </header>
 
-    <!-- الواجهة الرئيسية (Hero Section) -->
-    <section class="hero">
-        <div class="hero-container">
-            <!-- الجانب الأيمن: النصوص والأزرار -->
-            <div class="hero-content">
-                <span class="badge">&lt;/ محمد علي &gt; - أهلاً بك في مساحتي الرقمية</span>
-                <h1>أنا محمد <span class="highlight">علي</span>، أصنع تجارب ويب عصرية ومبتكرة.</h1>
-                <p>أساعد الأفراد والشركات على بناء مواقع إلكترونية سريعة، جذابة، ومتوافقة مع جميع الشاشات بأحدث التقنيات.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn-primary">تصفح أعمالي</a>
-                    <a href="#contact" class="btn-secondary">تواصل معي</a>
-                </div>
-            </div>
-            <!-- الجانب الأيسر: الصورة المحددة -->
-            <div class="hero-image-area">
-                <a href="#projects">
-                    <img src="./imgs/html.png" alt="صورة محمد علي">
-                </a>
-            </div>
+  <!-- الواجهة الرئيسية (Hero Section) -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="video-wrapper">
+        <video class="intro-video" id="aass" src="./imgs/intro_mohamed_ali_11.mp4" muted loop playsinline  ></video>
+        <audio id="introMusic" src="./sounds/intro_music.wav" loop></audio>
+        <div class="video-controls">
+          <button type="button" class="video-btn" id="Pause" aria-label="تشغيل وإيقاف الفيديو">⏸ تشغيل</button>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- قسم من أنا (About) -->
-    <section id="about" class="section">
-        <h2 class="section-title">من <b>أنا</b></h2>
-        <div class="about-grid">
-            <div class="about-text">
-                <p>أنا محمد علي جمال، عمري 11 سنة ومهتم بعالم البرمجة وتطوير المواقع.</p>
-                <p>بدأت رحلتي البرمجية بتعلم <mark>Python</mark> كأول لغة برمجة، ثم انتقلت لتطوير الويب وتعلمت:</p>
-                <p>• اللغة الثانية: <strong>HTML</strong> (لبناء هيكل الصفحات)</p>
-                <p>• اللغة الثالثة: <strong>CSS</strong> (لتصميم وتنسيق المواقع)</p>
-                <p>• اللغة الرابعة: <strong>JavaScript</strong> (إضافة التفاعل والحركة)</p>
-            </div>
-            <div class="stats-grid">
-                <div class="stat-card">
-                    <h3>+20</h3>
-                    <p>مشروع مكتمل</p>
-                </div>
-                <div class="stat-card">
-                    <h3>+4</h3>
-                    <p>لغات وتقنيات أتقنها في البرمجة وتطوير الويب</p>
-                </div>
-                <div class="stat-card">
-                    <h3>100%</h3>
-                    <p>شغف وتعلّم مستمر</p>
-                </div>
-            </div>
+  <!-- قسم من أنا (About) -->
+  <section id="about" class="section">
+    <div class="about-grid">
+      <div class="about-media">
+        <div class="skills">
+          <h2>مهاراتي</h2>
+          <p>HTML - 90%</p>
+          <progress value="90" max="100"></progress>
+
+          <p>CSS - 60%</p>
+          <progress value="60" max="100"></progress>
+
+          <p>JavaScript - 20%</p>
+          <progress value="20" max="100"></progress>
+
+          <p>Python - 80%</p>
+          <progress value="80" max="100"></progress>
         </div>
-    </section>
+      </div>
 
-    <!-- قسم الخدمات والباقات (Services) -->
-    <section id="services" class="section">
-        <h2 id="money" class="section-title">ما الذي <b>أقدمه</b></h2>
-        <div class="grid-3">
-            <div class="card">
-                <h3>تصميم الواجهات (UI/UX)</h3>
-                <p>تصميم واجهات مستخدم عصرية وأنيقة تركز على راحة العين وسهولة التصفح.</p>
-            </div>
-            <div class="card">
-                <h3>تطوير المواقع (Frontend)</h3>
-                <p>كتابة كود نظيف وسريع باستخدام HTML, CSS, JavaScript متوافق مع كل الأجهزة.</p>
-            </div>
-            <div class="card">
-                <h3>تحسين الأداء والسرعة</h3>
-                <p>تسريع المواقع الحالية وتحسين ظهورها في محركات البحث لضمان أفضل تجربة.</p>
-            </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>+20</h3>
+          <p>مشروع مكتمل</p>
         </div>
-        <div class="money" style="text-align: center; margin-top: 30px;">
-            <a href="./money.html" class="btn-primary" style="background-color: black; color: white; margin: 0 5px;">🗿 باقة فضية</a>
-            <a href="./money.html" class="btn-primary" style="background-color: black; color: white; margin: 0 5px;">باقة ذهبية</a>
+        <div class="stat-card">
+          <h3>+4</h3>
+          <p>لغات وتقنيات أتقنها في البرمجة وتطوير الويب</p>
         </div>
-    </section>
-
-    <!-- قسم الأعمال (Projects) -->
-    <section id="projects" class="section">
-        <div id="xxx">
-            <h2 class="section-title">أحدث <b>أعمالي</b></h2>
-            <!-- المجموعة الأولى من المشاريع -->
-            <div class="grid-3">
-                <!-- المشروع الأول -->
-                <div class="project-card" style="background-color: black;">
-                    <a href="First-project/games/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-                        <div class="project-img">
-                            <img src="./imgs/Screenshot 2026-11-28 162422.png" width="600"  alt="موقع ألعاب">
-                        </div>
-                    </a>
-                    <div class="project-info">
-                        <h3>موقع ألعاب</h3>
-                        <p>سجل دخول واختر لعبة</p>
-                    </div>
-                </div>
-
-                <!-- المشروع الثاني -->
-                <div class="project-card">
-                    <a href="./f2-project/roaa.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-                        <div class="project-img">
-                            <img src="./imgs/Screenshot 2026-11-28 161803.png" alt="تطبيق تغيير الخلفيات">
-                        </div>
-                    </a>
-                    <div class="project-info">
-                        <h3>تطبيق تغيير الخلفيات</h3>
-                    </div>
-                </div>
-
-                <!-- المشروع الثالث -->
-                <div class="project-card">
-                    <a href="./f4-project/py.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-                        <div class="project-img">
-                            <img src="./imgs/WhatsApp Image 2026-11-28 at 7.36.37 PM.jpg" width="600"    alt="موقع شرح أكواد">
-                        </div>
-                    </a>
-                    <div class="project-info">
-                        <h3>موقع شرح أكواد</h3>
-                        <p>في py, html, CSS</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- المجموعة الثانية من المشاريع الإضافية -->
-            <div class="grid-3" style="margin-top: 30px;">
-
-
-                <!-- المشروع الثاني -->
-                <div class="project-card">
-                    <a href="./f5-project/school.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-                        <div class="project-img">
-                            <img src="./imgs/mo2_mhm.png" style="width: 800px;"  alt="school">
-                        </div>
-                    </a>
-                    <div class="project-info">
-                        <h3 style="color: black;"   >  school</h3>
-                    </div>
-                </div>
-
-        
-
-                <div class="project-card">
-                    <a href="./New folder/indexz.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-                        <div class="project-img">
-                            <img src="./imgs/Screenswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwhot 2026-12-03 195404.png" width="600" alt="موقع صفر ">
-                        </div>
-                    </a>
-                    <div class="project-info">
-                        <h3   style="color: black;"      > موقع صفر </h3>
-                        <p> موقع   </p>
-                    </div>
-                </div>
-
-
-
-
-
-
-
-
-
-
-
-                <div class="project-card">
-                    <a href="./whatsap/web_whatsap.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-                        <div class="project-img">
-                            <img  id="csc"  src="./imgs/whatsapp_preview.png" width="400" alt="موقع واتساب">
-                        </div>
-                    </a>
-                    <div class="project-info">
-                        <p>whatsap </p>
-                    </div>
-                </div>
-
-
-
-
-            </div>
-
+        <div class="stat-card">
+          <h3>100%</h3>
+          <p>شغف وتعلّم مستمر</p>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- قسم تواصل معي (Contact) -->
-    <section id="contact" class="section">
-        <div class="container">
-            <div class="header">
-                <span>خلينا نتكلم</span>
-                <h2>تواصل معايا</h2>
-                <p>عندك مشروع في بالك أو عايز نتعاون؟ يسعدني أسمع منك!</p>
+  <!-- قسم الخدمات (Services) -->
+  <section id="services" class="services">
+    <div class="services-badge">ما الذي أقدمه</div>
+
+    <div class="services-container">
+      <div class="service-card">
+        <h3>تصميم الواجهات (UI/UX)</h3>
+        <p>تصميم واجهات مستخدم عصرية وأنيقة تركز على راحة العين وسهولة التصفح.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>تطوير المواقع (Frontend)</h3>
+        <p>كتابة كود نظيف وسريع باستخدام HTML, CSS, JavaScript متوافق مع كل الأجهزة.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>تحسين الأداء والسرعة</h3>
+        <p>تسريع المواقع وتحسين ظهورها في محركات البحث لضمان أفضل تجربة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الأعمال (Projects) -->
+  <section id="projects" class="section">
+    <div id="xxx">
+      <h2 class="section-title">أحدث <b>أعمالي</b></h2>
+
+      <!-- المجموعة الأولى من المشاريع -->
+      <div class="grid-3">
+        <!-- كتاب قوانين الموقع PDF -->
+        <div class="project-card">
+          <a href="./support_mony_index_pdf/website_rules_book.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+            <div class="project-img" style="background: linear-gradient(135deg, #0b1124, #1a2544); flex-direction: column; gap: 10px; color: #f6c453;">
+              <span style="font-size: 52px; line-height: 1;">📖</span>
+              <span style="font-size: 16px; font-weight: bold; color: #00c2ff;">كتاب قوانين الموقع (PDF)</span>
             </div>
+          </a>
+          <div class="project-info">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
+              <h3>كتاب قوانين الموقع</h3>
+              <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
+            </div>
+            <p>ملف PDF — اضغط للفتح والقراءة</p>
+          </div>
+        </div>
 
-            <div class="contact-grid">
-                <!-- نموذج الإرسال -->
-                <div class="card">
-                    <form>
-                        <div class="form-group">
-                            <label>اسمك <span>*</span></label>
-                            <input type="text" placeholder="اسمك" required>
-                        </div>
-                        <div class="form-group">
-                            <label>إيميلك <span>*</span></label>
-                            <input type="email" placeholder="example@example.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label>الموضوع <span>*</span></label>
-                            <input type="text" placeholder="تعاون في مشروع" required>
-                        </div>
-                        <div class="form-group">
-                            <label>الرسالة <span>*</span></label>
-                            <textarea placeholder="أخبرني عن ..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn-submit">إرسال الرسالة</button>
-                    </form>
-                </div>
+        <!-- المشروع الأول -->
+        <div class="project-card">
+          <a href="./New folder/indexz.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+          
+            <div class="project-img">
+          
+              <img src="./imgs/Screenswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwhot 2026-12-03 195404.png" width="600" alt="موقع ">
+              
+            </div>
+                        <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
 
+          </a>
+          
+          <div class="project-info">
+            <h3 style="color: black;"> افلام موقع </h3>
+          </div>
+        </div>
+
+        <!-- المشروع السادس -->
+        <div class="project-card">
+          <a href="./f4-project/google.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+            <div class="project-img">
+              <img src="./imgs/gogale.png" width="600" alt="">
+            </div>
+            
+          </a>
+          
+                        <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
+              <p>جوجل </p>
+
+          <div class="project-info">
+            <h3>  </h3>
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- المجموعة الثانية من المشاريع -->
+      <div class="grid-3" style="margin-top: 30px;">
+        <!-- المشروع الثاني -->
+        <div class="project-card">
+          <a href="./f2-project/roaa.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+            <div class="project-img">
+              <img src="./imgs/Screenshot 2026-12-12 160837.png" width="900" alt="تطبيق  عصاير">
+            </div>
+                          <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
+
+          </a>
+          <div class="project-info">
+            <h3>تطبيق تغيير الخلفيات</h3>
+          </div>
+        </div>
+
+        <!-- المشروع الثالث -->
+        <div class="project-card">
+          <a href="./whatsap/web_whatsap.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+            <div class="project-img">
+              <img id="csc" src="./imgs/whatsapp_preview.png" width="400" alt="موقع واتساب">
+            </div>
+          </a>
+          <div class="project-info">
+            <p>whatsap</p>
+          </div>
+        </div>
+
+        <!-- المشروع الرابع -->
+        <div class="project-card" style="background-color: black;">
+          <a href="First-project/games/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+            <div class="project-img">
+              <img src="./imgs/Screenshot 2026-11-28 162422.png" width="600" alt="موقع ألعاب">
+            </div>
+          </a>
+          <div class="project-info">
+            <h3>موقع ألعاب</h3>
+            <p>سجل دخول واختر لعبة</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- المجموعة الثالثة من المشاريع -->
+      <div class="grid-3" style="margin-top: 30px;">
+        <!-- المشروع الخامس -->
+        <div class="project-card">
+          <a href="./f5-project/school.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+            <div class="project-img">
+              <img src="./imgs/mo2_mhm.png" style="width: 800px;" alt="school">
+            </div>
+          </a>
+          <div class="project-info">
+            <h3 style="color: black;">school</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- قسم الباقات والشراء -->
+  <div id="money" class="packages-links">
+    <a href="./support_mony_index_pdf/money.html"><button id="dd" class="btn-silver" type="button">باقة فضية</button></a>
+    <a href="./support_mony_index_pdf/money.html"><button id="dd-gold" class="btn-gold-pack" type="button">باقة ذهبية</button></a>
+  </div>
+
+  <hr style="background-color: rgba(255, 255, 255, 0);">
+
+  <!-- قسم تواصل معي (Contact) -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="header">
+        <span>خلينا نتكلم</span>
+        <h2>تواصل معايا</h2>
+        <p>عندك مشروع في بالك أو عايز نتعاون؟ يسعدني أسمع منك!</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- نموذج الإرسال -->
+        <div class="card">
+          <form id="saa" action="./support_mony_index_pdf/submit.html">
+            <div class="form-group">
+              <label for="y">اسمك <span>*</span></label>
+              <input type="text" name="y" id="y" placeholder="اسمك" required>
+            </div>
+            <div class="form-group">
+              <label for="e">إيميلك <span>*</span></label>
+              <input type="email" name="e" id="e" placeholder="example@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="vddd">الرسالة <span>*</span></label>
+              <textarea name="vddd" id="vddd" placeholder="أخبرني عن ..." required></textarea>
+            </div>
+            <button type="submit" id="hd" class="btn-submit">إرسال الرسالة</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- القائمة العائمة -->
+  <div class="floating-menu">
+    <div class="sss">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">من أنا</a>
+      <a href="#services">خدماتي</a>
+      <a href="#money">شراء</a>
+      <a href="#projects">أعمالي</a>
+      <a href="#contact">تواصل معي</a>
+      <a href="./support_mony_index_pdf/Support.html">الدعم الفني</a>
+      <a href="https://alidevhub.com" target="_blank" rel="noopener noreferrer">موقع علي</a>
+    </div>
+    <a href="#home" class="back-to-top" id="q" aria-label="القائمة السريعة">
+      <video src="./imgs/robot.mp4" autoplay muted loop playsinline></video>
+    </a>
+  </div>
+
+  <!-- التذييل (Footer) -->
+  <footer>
+    <h2>محمد علي</h2>
+    <h3 id="aa">muhammad.ali.g.dev@gmail.com</h3>
+    <p id="phone-number" dir="ltr">010 41305336</p>
+    <div class="social-links">
+      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك">
+        <i class="fa-brands fa-square-facebook" style="width: 100px; color: rgb(131, 174, 255);"></i>
+      </a>
+      <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="تيك توك">
+        <i class="fa-brands fa-tiktok" style="width: 100px; color: rgb(255, 255, 255);"></i>
+      </a>
+      <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="يوتيوب">
+        <i class="fa-brands fa-youtube" style="width: 100px; color: rgb(255, 0, 0);"></i>
+      </a>
+    </div>
+  </footer>
+
+  <video class="bg-video" src="./imgs/glitter_bg.mp4" autoplay muted loop playsinline></video>
+
+  <script src="./javascript/app.js"></script>
+</body>
+
+</html>
