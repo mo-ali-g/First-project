@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الإعدادات</title>
+  <style>
+    body {
+      background-color: #fff;
+      color: #333;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 20px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    /* تصميم الوضع الليلي */
+    body.dark-mode {
+      background-color: #18191a;
+      color: #e4e6eb;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: background 0.3s;
+    }
+
+    body.dark-mode .container {
+      background: #242526;
+    }
+
+    .header-center {
+      text-align: center;
+      margin-bottom: 25px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    body.dark-mode .header-center {
+      border-bottom-color: #3a3b3c;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: #007bff;
+      margin-top: 25px;
+      margin-bottom: 15px;
+    }
+
+    .setting-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    body.dark-mode .setting-item {
+      border-bottom-color: #3a3b3c;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select {
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      width: 50%;
+    }
+
+    input[type="checkbox"] {
+      transform: scale(1.3);
+      cursor: pointer;
+    }
+
+    .btn-save {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 25px;
+    }
+
+    .btn-save:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 968px) {
+      body {
+        padding: 12px;
+      }
+
+      .container {
+        max-width: 100%;
+        padding: 18px;
+      }
+
+      .header-center {
+        font-size: 1.5rem;
+        margin-bottom: 18px;
+      }
+
+      .setting-item {
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      select {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="header-center">الإعدادات</h1>
+
+    <!-- القسم الأول: المظهر واللغة -->
+    <h2>🎨 المظهر واللغة</h2>
+    <div class="setting-item">
+      <label for="darkMode">الوضع الليلي</label>
+      <input type="checkbox" id="darkMode">
+    </div>
+    <div class="setting-item">
+      <label for="language">لغة التطبيق</label>
+      <select id="language">
+        <option value="ar" selected>العربية</option>
+        <option value="en">الإنجليزية</option>
+        <option value="fr">الفرنسية</option>
+      </select>
+    </div>
+    <div class="setting-item">
+      <label for="fontSize">حجم الخط</label>
+      <input type="range" id="fontSize" min="12" max="24" value="16">
+    </div>
+
+    <!-- القسم الثاني: الحساب -->
+    <h2>👤 إعدادات الحساب</h2>
+    <div class="setting-item">
+      <label for="username">اسم المستخدم</label>
+      <input type="text" id="username" placeholder="أدخل اسمك">
+    </div>
+
+    <!-- القسم الثالث: الإشعارات -->
+    <h2>🔔 الإشعارات</h2>
+    <div class="setting-item">
+      <label for="pushNotif">إشعارات التطبيق</label>
+      <input type="checkbox" id="pushNotif" checked>
+    </div>
+    <div class="setting-item">
+      <label for="emailNotif">رسائل البريد الإلكتروني الترويجية</label>
+      <input type="checkbox" id="emailNotif">
+    </div>
+    <div class="setting-item">
+      <label for="soundNotif">أصوات التنبيه</label>
+      <input type="checkbox" id="soundNotif" checked>
+    </div>
+
+    <!-- القسم الرابع: الخصوصية والأمان -->
+    <h2>🔒 الخصوصية والأمان</h2>
+    <div class="setting-item">
+      <label for="privateAccount">حساب خاص (إخفاء الملف الشخصي)</label>
+      <input type="checkbox" id="privateAccount">
+    </div>
+    <div class="setting-item">
+      <label for="twoFactor">المصادقة الثنائية (2FA)</label>
+      <input type="checkbox" id="twoFactor">
+    </div>
+    <div class="setting-item">
+      <label for="location">مشاركة الموقع الجغرافي</label>
+      <input type="checkbox" id="location" checked>
+    </div>
+
+    <!-- زر الحفظ -->
+    <button class="btn-save" onclick="alert('تم حفظ الإعدادات بنجاح!'); location.href='./dashboard.html'">حفظ
+      التغييرات</button>
+  </div>
+<script>
+  let darkMode = document.querySelector("#darkMode");
+
+  darkMode.onclick = function () {
+    if (document.body.style.background === "black") {
+      document.body.style.background = "#fff";
+    } else {
+      document.body.style.background = "black";
+    }
+  };
+</script>
+
+</body>
+
+</html>

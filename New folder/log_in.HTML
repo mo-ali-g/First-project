@@ -108,7 +108,7 @@
       width: 322px;
       transform: skewX(-30deg);
 
-      background: linear-gradient(90deg, transparent 0%, rgba(160, 20, 10, 0.85) 18%, #d62818 42%, #ff9e94 50%, #d62818 58%, rgba(160, 20, 10, 0.85) 82%, transparent 1100px);
+    
     }
 
     .continue-btn:hover {
@@ -134,11 +134,6 @@
         min-height: 100dvh;
       }
 
-      #sss {
-        object-fit: cover;
-        object-position: center;
-      }
-
       .signin-card {
         width: 100%;
         max-width: 420px;
@@ -152,16 +147,15 @@
         padding: 12px 20px;
         margin: 0 auto 24px;
         text-align: center;
-        font-size: 1.75rem;
+        
         transform: skewX(-16deg);
         background: linear-gradient(90deg,
             transparent 0%,
             rgba(160, 20, 10, 0.85) 15%,
-            #d62818 42%,
-            #ff9e94 50%,
-            #d62818 58%,
+            #00abfa 42%,
+         
             rgba(160, 20, 10, 0.85) 85%,
-            transparent 100%);
+            transparent 1022222%);
       }
 
       .input-group {
@@ -204,16 +198,30 @@
         transform: skewX(-12deg);
       }
     }
+    #s{margin-left: 10px;}
+    #button{margin-bottom:211px ;      background-color: #c93b7b;  color: white; padding: 20px; font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;  border: none;   transform: translateX(1); }  
+    #button:hover{background-color: #ff2d8b;}
+  #button:active{background-color: #000000; }
+  @media (max-width: 600px){
+    img{display: none ;}
+    #button{display: none;}
+  }
   </style>
 </head>
 
 <body>
+<a href="./indexz.html"><button type="button" id="button"   >خروج </button>
+ </a>
+
+
   <div class="signin-card">
     <h1 class="banner">Sign in </h1>
     <form action="#">
       <div class="input-group">
+        <div id="name_input"  style="display: none;" > 
         <label for="username">User name</label>
         <input type="text" name="name" id="username"  placeholder="User name"  required >
+      </div>
       </div>
       <div class="input-group">
         <label for="email">Email</label>
@@ -225,8 +233,27 @@
       </div>
       <button type="submit" class="continue-btn">Continue</button>
     </form>
+      <button type="button" class="continue-btn"  id="qw" >sin in  </button>
+
   </div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Key-dynamic-color.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="600" id="s" alt="">
+
   <img src="../imgs/sdasdasdas.png" alt="" id="sss">
+  <script>
+  const q = document.getElementById("name_input");
+let qw = document.getElementById("qw");
+
+qw.onclick = function () {
+    q.style.display = 'block';
+    qw.textContent = "log in";
+document.getElementById("s").src = "https://img.icons8.com/fluency-systems-filled/512/FFFFFF/login-rounded-right.png";
+    qw.onclick = function () {
+      document.getElementById("s").src = "https://upload.wikimedia.org/wikipedia/commons/e/ef/Key-dynamic-color.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original";
+      q.style.display = 'none';
+      qw.textContent = "sin in"
+     }
+  };
+  </script>
 </body>
 
 </html>

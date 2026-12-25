@@ -1,13 +1,13 @@
-﻿<!DOCTYPE html>
+﻿﻿<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>محمد علي | مطور ويب</title>
-  <link rel="stylesheet" href="./css/style.css">
   <link rel="icon" href="./getDefaultAvatar.png" type="image/x-icon">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
 </head>
 
 <body id="home">
@@ -23,11 +23,20 @@
   <!-- الواجهة الرئيسية (Hero Section) -->
   <section class="hero">
     <div class="hero-container">
-      <div class="video-wrapper">
-        <video class="intro-video" id="aass" src="./imgs/intro_mohamed_ali_11.mp4" muted loop playsinline  ></video>
-        <audio id="introMusic" src="./sounds/intro_music.wav" loop></audio>
-        <div class="video-controls">
-          <button type="button" class="video-btn" id="Pause" aria-label="تشغيل وإيقاف الفيديو">⏸ تشغيل</button>
+      <div class="hero-content hero-summary">
+        <span class="hero-tag">&lt;/ محمد علي &gt;</span>
+        <h1>أهلاً بك في موقعي ✨<br>أنا <span class="highlight">محمد علي جمال</span></h1>
+        <p class="hero-subtitle">مطور ويب • عمري 11 سنة • أصنع تجارب ويب عصرية ومبتكرة</p>
+        <p class="hero-desc">
+          أعمل على تطوير مواقع وتطبيقات ويب باستخدام <strong class="tech-glow">HTML</strong> و<strong
+            class="tech-glow">Python</strong> و<strong class="tech-glow">CSS</strong> و<strong
+            class="tech-glow">JavaScript</strong>،
+          وأنجزت أكثر من <strong>20 مشروعاً</strong> بشغف وتعلّم مستمر — من بينها موقع ألعاب تفاعلي، تطبيق شات واتساب،
+          موقع مدرسة متكامل، موقع شرح أكواد، احتفالية رأس السنة، وكتاب قوانين الموقع.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">تصفح أعمالي</a>
+          <a href="#contact" class="btn-secondary">تواصل معي</a>
         </div>
       </div>
     </div>
@@ -69,9 +78,59 @@
       </div>
     </div>
   </section>
+  <h2 id="services"></h2>
+
+
+
+  <!-- قسم الشهادات والإنجازات -->
+  <section id="s" class="certificates-section">
+    <div class="certificates-header">
+      <span class="certificates-badge">🏆 شهاداتي وإنجازاتي</span>
+    <h1><strong class="tech-glow" >  الشهادات التي حصلت عليها</strong></h1>
+      <p>مجموعة من الشهادات المعتمدة التي توثّق رحلتي وتطوري المستمر في عالم البرمجة وتطوير الويب</p>
+    </div>
+
+    <div class="certificates-grid">
+      <a  id="wqew" href="./support_mony_index_pdf/1792940879_Certificate - 14879 - Mohamed Ali Gamal.pdf"
+        target="_blank" rel="noopener noreferrer">
+        <div class="certificate-icon gold">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="certificate-body">
+          <span class="certificate-tag">شهادة معتمدة • PDF</span>
+          <h3>شهادة إنجاز رسمية</h3>
+          <p>شهادة تقدير وإنجاز باسم محمد علي جمال — اضغط هنا لفتح الشهادة والاطلاع عليها.</p>
+        </div>
+        <span class="certificate-action" id="qwe2" >
+          عرض الشهادة
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+      </a>
+
+      <a class="certificate-card" href="./support_mony_index_pdf/0c955ca7-c3a1-4396-85f8-f28bdbbe1c15.pdf"
+        target="_blank" rel="noopener noreferrer">
+        <div class="certificate-icon cyan">
+          <i class="fa-solid fa-medal"></i>
+        </div>
+        <div class="certificate-body">
+          <span class="certificate-tag">شهادة تقييم • PDF</span>
+          <h3>شهادة تقييمية</h3>
+          <p>شهادة تقييم شاملة للمهارات والأداء — اضغط هنا لفتح ملف الشهادة والاطلاع عليها.</p>
+        </div>
+        <span class="certificate-action">
+          عرض الشهادة
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+      </a>
+    </div>
+  </section>
+
+
+
+
 
   <!-- قسم الخدمات (Services) -->
-  <section id="services" class="services">
+  <section class="services">
     <div class="services-badge">ما الذي أقدمه</div>
 
     <div class="services-container">
@@ -101,8 +160,10 @@
       <div class="grid-3">
         <!-- كتاب قوانين الموقع PDF -->
         <div class="project-card">
-          <a href="./support_mony_index_pdf/website_rules_book.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-            <div class="project-img" style="background: linear-gradient(135deg, #0b1124, #1a2544); flex-direction: column; gap: 10px; color: #f6c453;">
+          <a href="./support_mony_index_pdf/website_rules_book.pdf" target="_blank" rel="noopener noreferrer"
+            style="text-decoration: none;">
+            <div class="project-img"
+              style="background: linear-gradient(135deg, #0b1124, #1a2544); flex-direction: column; gap: 10px; color: #f6c453;">
               <span style="font-size: 52px; line-height: 1;">📖</span>
               <span style="font-size: 16px; font-weight: bold; color: #00c2ff;">كتاب قوانين الموقع (PDF)</span>
             </div>
@@ -110,7 +171,8 @@
           <div class="project-info">
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
               <h3>كتاب قوانين الموقع</h3>
-              <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
+              <span
+                style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
             </div>
             <p>ملف PDF — اضغط للفتح والقراءة</p>
           </div>
@@ -119,16 +181,18 @@
         <!-- المشروع الأول -->
         <div class="project-card">
           <a href="./New folder/indexz.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-          
+
             <div class="project-img">
-          
-              <img src="./imgs/Screenswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwhot 2026-12-03 195404.png" width="600" alt="موقع ">
-              
+
+              <img src="./imgs/Screenswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwhot 2026-12-03 195404.png" width="600"
+                alt="موقع ">
+
             </div>
-                        <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
+            <span
+              style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
 
           </a>
-          
+
           <div class="project-info">
             <h3 style="color: black;"> افلام موقع </h3>
           </div>
@@ -140,14 +204,15 @@
             <div class="project-img">
               <img src="./imgs/gogale.png" width="600" alt="">
             </div>
-            
+
           </a>
-          
-                        <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
-              <p>جوجل </p>
+
+          <span
+            style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
+          <p>جوجل </p>
 
           <div class="project-info">
-            <h3>  </h3>
+            <h3> </h3>
             <p></p>
           </div>
         </div>
@@ -157,15 +222,17 @@
       <div class="grid-3" style="margin-top: 30px;">
         <!-- المشروع الثاني -->
         <div class="project-card">
-          <a href="./f2-project/roaa.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+          <a href="./New folder (2)/signup.html" target="_blank" rel="noopener noreferrer"
+            style="text-decoration: none;">
             <div class="project-img">
-              <img src="./imgs/Screenshot 2026-12-12 160837.png" width="900" alt="تطبيق  عصاير">
+              <img src="./imgs/bank.png" width="900" alt="تطبيق  البنك ">
             </div>
-                          <span style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
+            <span
+              style="background-color: #16a34a; color: #ffffff; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: bold;">جديد</span>
 
           </a>
           <div class="project-info">
-            <h3>تطبيق تغيير الخلفيات</h3>
+            <h3>تطبيق البنك </h3>
           </div>
         </div>
 
@@ -183,7 +250,8 @@
 
         <!-- المشروع الرابع -->
         <div class="project-card" style="background-color: black;">
-          <a href="First-project/games/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+          <a href="First-project/games/index.html" target="_blank" rel="noopener noreferrer"
+            style="text-decoration: none;">
             <div class="project-img">
               <img src="./imgs/Screenshot 2026-11-28 162422.png" width="600" alt="موقع ألعاب">
             </div>
@@ -217,8 +285,10 @@
 
   <!-- قسم الباقات والشراء -->
   <div id="money" class="packages-links">
-    <a href="./support_mony_index_pdf/money.html"><button id="dd" class="btn-silver" type="button">باقة فضية</button></a>
-    <a href="./support_mony_index_pdf/money.html"><button id="dd-gold" class="btn-gold-pack" type="button">باقة ذهبية</button></a>
+    <a href="./support_mony_index_pdf/money.html"><button id="dd" class="btn-silver" type="button">باقة
+        فضية</button></a>
+    <a href="./support_mony_index_pdf/money.html"><button id="dd-gold" class="btn-gold-pack" type="button">باقة
+        ذهبية</button></a>
   </div>
 
   <hr style="background-color: rgba(255, 255, 255, 0);">
@@ -259,16 +329,16 @@
   <div class="floating-menu">
     <div class="sss">
       <a href="#home">الرئيسية</a>
-      <a href="#about">من أنا</a>
       <a href="#services">خدماتي</a>
+      <a href="#s">شهاداتي</a>
       <a href="#money">شراء</a>
       <a href="#projects">أعمالي</a>
       <a href="#contact">تواصل معي</a>
       <a href="./support_mony_index_pdf/Support.html">الدعم الفني</a>
       <a href="https://alidevhub.com" target="_blank" rel="noopener noreferrer">موقع علي</a>
     </div>
-    <a href="#home" class="back-to-top" id="q" aria-label="القائمة السريعة">
-      <video src="./imgs/robot.mp4" autoplay muted loop playsinline></video>
+    <a class="back-to-top">
+      <img src="https://outletlamper.dk/cdn/shop/files/Robot-1.png?v=1774437842" alt="القائمة السريعة">
     </a>
   </div>
 
@@ -290,7 +360,6 @@
     </div>
   </footer>
 
-  <video class="bg-video" src="./imgs/glitter_bg.mp4" autoplay muted loop playsinline></video>
 
   <script src="./javascript/app.js"></script>
 </body>

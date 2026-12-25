@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بنك المستقبل - الرسائل والإشعارات</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #eef2f6;
+      color: #1e293b;
+      min-height: 100vh;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f172a;
+      color: #fff;
+      padding: 20px 25px;
+      border-radius: 16px;
+      margin-bottom: 25px;
+    }
+
+    .top-header h1 {
+      font-size: 1.5rem;
+      color: #f59e0b;
+    }
+
+    .back-btn {
+      background: #f59e0b;
+      color: #0f172a;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #d97706;
+      color: #fff;
+    }
+
+    .messages-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .message-card {
+      background: #fff;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+      border-right: 4px solid #1e3a8a;
+      scroll-margin-top: 20px;
+      transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .message-card:target {
+      border-right: 5px solid #f59e0b;
+      background: #fffbeb;
+      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.2);
+    }
+
+    .message-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .msg-number {
+      font-weight: bold;
+      color: #1e3a8a;
+      font-size: 0.95rem;
+    }
+
+    .msg-date {
+      color: #64748b;
+      font-size: 0.85rem;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    .badge-in {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-out {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .message-card h3 {
+      color: #0f172a;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+    .message-card{margin-bottom: 10900px;}
+
+    .message-card p {
+      color: #475569;
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+
+    .msg-amount {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #0f172a;
+    }
+
+    @media (max-width: 968px) {
+      body {
+        padding: 14px;
+      }
+
+      .top-header {
+        text-align: center;
+        gap: 12px;
+        padding: 16px;
+      }
+
+      .top-header h1 {
+        font-size: 1.3rem;
+      }
+
+      .back-btn {
+        text-align: center;
+      }
+
+      .message-card {
+        padding: 16px;
+      }
+
+      .message-card h3 {
+        font-size: 1.05rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header class="top-header">
+      <h1>الرسائل والإشعارات البنكية</h1>
+      <a href="./dashboard.html" class="back-btn">العودة إلى لوحة التحكم</a>
+    </header>
+
+    <section class="messages-list">
+      <article class="message-card" id="رسالة-1">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 1</span>
+          <span class="badge badge-in">إشعار</span>
+          <span class="msg-date">25 ديسمبر 2026</span>
+        </div>
+        <h3>إشعار: تم تفعيل رمز الأمان OTP بنجاح</h3>
+        <p>تم تفعيل خدمة رمز التحقق المؤقت (OTP) على حسابك بنجاح لزيادة أمان جميع معاملاتك البنكية الإلكترونية.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-2">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 2</span>
+          <span class="badge badge-in">وارد</span>
+          <span class="msg-date">24 ديسمبر 2026</span>
+        </div>
+        <h3>إيداع راتب شهري</h3>
+        <p>تم إضافة الراتب الشهري إلى حسابك الجاري بنجاح ويمكنك استخدام الرصيد الآن.</p>
+        <div class="msg-amount">المبلغ: +15,000.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-3">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 3</span>
+          <span class="badge badge-out">تنبيه</span>
+          <span class="msg-date">23 ديسمبر 2026</span>
+        </div>
+        <h3>تنبيه أمني: تسجيل دخول جديد من متصفح Chrome</h3>
+        <p>تم رصد عملية تسجيل دخول جديدة إلى حسابك من متصفح Chrome. إذا لم تكن أنت من قام بذلك، يرجى تغيير كلمة المرور فوراً.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-4">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 4</span>
+          <span class="badge badge-in">رسالة</span>
+          <span class="msg-date">22 ديسمبر 2026</span>
+        </div>
+        <h3>رسالة: كشف الحساب الشهري جاهز للتحميل</h3>
+        <p>كشف حسابك الشهري متاح الآن للاطلاع والتحميل من قسم كشف الحساب في لوحة التحكم.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-5">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 5</span>
+          <span class="badge badge-in">وارد</span>
+          <span class="msg-date">21 ديسمبر 2026</span>
+        </div>
+        <h3>استرداد نقدي (كاش باك) على مشتريات الشهر</h3>
+        <p>تم إضافة مبلغ الاسترداد النقدي المستحق عن مشترياتك الشهرية بالبطاقة البلاتينية.</p>
+        <div class="msg-amount">المبلغ: +250.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-6">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 6</span>
+          <span class="badge badge-out">صادر</span>
+          <span class="msg-date">20 ديسمبر 2026</span>
+        </div>
+        <h3>سداد فاتورة كهرباء</h3>
+        <p>تم سداد فاتورة الكهرباء الشهرية بنجاح وخصم القيمة من حسابك.</p>
+        <div class="msg-amount">المبلغ: -450.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-7">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 7</span>
+          <span class="badge badge-out">تذكير</span>
+          <span class="msg-date">19 ديسمبر 2026</span>
+        </div>
+        <h3>رسالة: تذكير بموعد سداد قسط البطاقة الائتمانية</h3>
+        <p>نذكركم بقرب موعد سداد القسط الشهري للبطاقة الائتمانية لتجنب أي رسوم تأخير.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-8">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 8</span>
+          <span class="badge badge-in">عرض</span>
+          <span class="msg-date">18 ديسمبر 2026</span>
+        </div>
+        <h3>عرض: استرداد نقدي 10% على المشتريات الأونلاين</h3>
+        <p>استمتع باسترداد نقدي 10% عند استخدام بطاقتك البلاتينية في المشتريات عبر الإنترنت حتى نهاية الشهر.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-9">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 9</span>
+          <span class="badge badge-out">صادر</span>
+          <span class="msg-date">17 ديسمبر 2026</span>
+        </div>
+        <h3>سحب نقدي من ماكينة ATM فرع الدقي</h3>
+        <p>تمت عملية سحب نقدي بنجاح من ماكينة الصراف الآلي في فرع الدقي.</p>
+        <div class="msg-amount">المبلغ: -2,000.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-10">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 10</span>
+          <span class="badge badge-in">إشعار</span>
+          <span class="msg-date">16 ديسمبر 2026</span>
+        </div>
+        <h3>رسالة: تم ربط بطاقتك بنجاح مع تطبيق Apple Pay</h3>
+        <p>بطاقتك البلاتينية أصبحت جاهزة الآن للدفع السريع والآمن عبر تطبيق Apple Pay.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-11">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 11</span>
+          <span class="badge badge-out">صادر</span>
+          <span class="msg-date">15 ديسمبر 2026</span>
+        </div>
+        <h3>تحويل لصديق عبر إنستا باي</h3>
+        <p>تم تنفيذ التحويل الفوري عبر شبكة إنستا باي بنجاح.</p>
+        <div class="msg-amount">المبلغ: -1,200.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-12">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 12</span>
+          <span class="badge badge-in">وارد</span>
+          <span class="msg-date">14 ديسمبر 2026</span>
+        </div>
+        <h3>إيداع نقدي عبر ماكينة الصراف الآلي</h3>
+        <p>تم إيداع المبلغ النقدي في حسابك عبر ماكينة الصراف الآلي بنجاح.</p>
+        <div class="msg-amount">المبلغ: +3,500.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-13">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 13</span>
+          <span class="badge badge-out">صادر</span>
+          <span class="msg-date">12 ديسمبر 2026</span>
+        </div>
+        <h3>مشتريات سوبر ماركت بالبطاقة البلاتينية</h3>
+        <p>تم تنفيذ عملية شراء بالبطاقة البلاتينية في السوبر ماركت.</p>
+        <div class="msg-amount">المبلغ: -850.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-14">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 14</span>
+          <span class="badge badge-in">تحديث</span>
+          <span class="msg-date">10 ديسمبر 2026</span>
+        </div>
+        <h3>رسالة: تم رفع الحد اليومي للمشتريات الدولية</h3>
+        <p>تم تحديث ورفع الحد اليومي المسموح به للمشتريات الدولية على بطاقتك بنجاح.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-15">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 15</span>
+          <span class="badge badge-out">صادر</span>
+          <span class="msg-date">08 ديسمبر 2026</span>
+        </div>
+        <h3>سداد فاتورة الغاز الطبيعي إلكترونياً</h3>
+        <p>تم سداد فاتورة الغاز الطبيعي إلكترونياً بنجاح.</p>
+        <div class="msg-amount">المبلغ: -180.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-16">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 16</span>
+          <span class="badge badge-in">مكافآت</span>
+          <span class="msg-date">07 ديسمبر 2026</span>
+        </div>
+        <h3>رسالة: نقاط مكافآتك وصلت إلى 5,000 نقطة جاهزة للاستبدال</h3>
+        <p>تهانينا! لقد وصلت إلى 5,000 نقطة مكافآت يمكنك استبدالها بقسائم شراء أو استرداد نقدي.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-17">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 17</span>
+          <span class="badge badge-out">صادر</span>
+          <span class="msg-date">05 ديسمبر 2026</span>
+        </div>
+        <h3>سداد فاتورة الإنترنت المنزلي</h3>
+        <p>تم سداد اشتراك الإنترنت المنزلي الشهري بنجاح.</p>
+        <div class="msg-amount">المبلغ: -310.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-18">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 18</span>
+          <span class="badge badge-out">صادر</span>
+          <span class="msg-date">03 ديسمبر 2026</span>
+        </div>
+        <h3>اشتراك شهري في خدمات البث والترفيه</h3>
+        <p>تم تجديد الاشتراك الشهري في خدمات البث والترفيه تلقائياً.</p>
+        <div class="msg-amount">المبلغ: -120.00 ج.م</div>
+      </article>
+
+      <article class="message-card" id="رسالة-19">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 19</span>
+          <span class="badge badge-in">إشعار</span>
+          <span class="msg-date">02 ديسمبر 2026</span>
+        </div>
+        <h3>رسالة: تم تحديث بيانات الهوية الشخصية بنجاح</h3>
+        <p>تم استلام وتوثيق بيانات الهوية الشخصية المحدثة على حسابك بنجاح.</p>
+      </article>
+
+      <article class="message-card" id="رسالة-20">
+        <div class="message-meta">
+          <span class="msg-number">رسالة 20</span>
+          <span class="badge badge-in">إدارة</span>
+          <span class="msg-date">01 ديسمبر 2026</span>
+        </div>
+        <h3>رسالة: تحديث شروط الاستخدام وسياسة الخصوصية</h3>
+        <p>قمنا بتحديث شروط الاستخدام وسياسة الخصوصية لتقديم تجربة مصرفية أكثر أماناً وشفافية.</p>
+      </article>
+    </section>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بنك المستقبل - لوحة التحكم</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #eef2f6;
+      color: #1e293b;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* القائمة الجانبية */
+    .sidebar {
+      width: 250px;
+      background: #0f172a;
+      color: #fff;
+      padding: 25px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #f59e0b;
+      margin-bottom: 40px;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    .sidebar nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sidebar nav a {
+      display: block;
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 12px 15px;
+      border-radius: 8px;
+      transition: all 0.3s;
+      font-weight: 500;
+    }
+
+    .sidebar nav a:hover,
+    .sidebar nav a.active {
+      background: #1e293b;
+      color: #f59e0b;
+      border-right: 4px solid #f59e0b;
+    }
+
+    .logout {
+      color: #f87171 !important;
+      border-top: 1px solid #1e293b;
+      padding-top: 15px;
+    }
+
+    /* المحتوى الرئيسي */
+    .main-content {
+      flex: 12;
+      padding: 30px;
+    }
+
+    .top-bar {}
+
+    .user-welcome h2 {
+      font-size: 1.5rem;
+      color: #0f172a;
+    }
+
+    .user-welcome p {
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+
+    /* تصميم البطاقة البنكية */
+    .credit-card {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      color: #fff;
+      padding: 25px;
+      border-radius: 16px;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-type {
+      color: #f59e0b;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .balance-box {
+      margin: 20px 0;
+    }
+
+    .balance-box span {
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    .balance-box h3 {
+      font-size: 2rem;
+      margin-top: 5px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      letter-spacing: 1.5px;
+    }
+
+    /* الصناديق البيضاء */
+    .card-box {
+      background: #fff;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    }
+
+    .card-box h3 {
+      margin-bottom: 20px;
+      color: #0f172a;
+      font-size: 1.2rem;
+    }
+
+    /* نموذج التحويل */
+    .form-row {
+      grid-template-columns:  1fr 1fr;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+      color: #475569;
+      font-weight: 600;
+    }
+
+    input {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #f8fafc;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #1e3a8a;
+      background: #fff;
+    }
+
+    button {
+      width: 100%;
+      background: #f59e0b;
+      color: #0f172a;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #d97706;
+      color: #fff;
+    }
+
+    /* جدول المعاملات */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 14px;
+      text-align: right;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    th {
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .badge {
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    .badge-in {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-out {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .msg-link {
+      color: #1e293b;
+      text-decoration: none;
+      display: block;
+      transition: color 0.2s;
+    }
+
+    .msg-link:hover {
+      color: #1e3a8a;
+      text-decoration: underline;
+    }
+
+    /* التجاوب مع الشاشات الصغيرة */
+    @media (max-width: 968px) {
+      body {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        padding: 15px;
+      }
+
+      .logo {
+        margin-bottom: 15px;
+        font-size: 1.4rem;
+      }
+
+      .sidebar nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+
+      .sidebar nav a {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+      }
+
+      .logout {
+        border-top: none;
+        padding-top: 8px;
+        margin-top: 8px;
+      }
+
+      .main-content {
+        padding: 16px;
+      }
+
+      .top-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .credit-card {
+        padding: 18px;
+        margin-bottom: 16px;
+      }
+
+      .balance-box h3 {
+        font-size: 1.6rem;
+      }
+
+      .card-box {
+        padding: 16px;
+        overflow-x: auto;
+      }
+
+      th,
+      td {
+        padding: 10px 8px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <aside class="sidebar">
+    <div>
+      <div class="logo">بنك المستقبل</div>
+      <nav>
+        <ul>
+          <li><a href="#overview" class="active">نظرة عامة</a></li>
+          <li><a href="./transfer.html">التحويلات المالية</a></li>
+          <li><a href="./statement.html">كشف الحساب</a></li>
+          <li><a href="./settings.html">الإعدادات</a></li>
+        </ul>
+      </nav>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="./login.html" class="logout">تسجيل الخروج</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <div class="top-bar">
+      <div class="user-welcome">
+        <h2>أهلاً بك</h2>
+        <p>إليك ملخص نشاطك المالي اليوم</p>
+      </div>
+    </div>
+
+    <div class="top-grid">
+      <!-- البطاقة البنكية -->
+      <div class="credit-card" id="cards">
+        <div class="card-header">
+          <span>البطاقة البلاتينية</span>
+          <span class="card-type">VISA</span>
+        </div>
+        <div class="balance-box">
+          <span>الرصيد المتاح حالياً</span>
+          <h3>25,450.00 ج.م</h3>
+        </div>
+        <div class="card-footer">
+          <span>**** **** **** 9012</span>
+          <span>12/29</span>
+        </div>
+      </div>
+
+      <!-- سجل المعاملات والرسائل -->
+      <div class="card-box" id="history">
+        <h3>أحدث العمليات والرسائل البنكية</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>التاريخ</th>
+              <th>الرسالة / العملية</th>
+              <th>الحالة</th>
+              <th>المبلغ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>25 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-1" class="msg-link">إشعار: تم تفعيل رمز الأمان OTP بنجاح</a></td>
+              <td><span class="badge badge-in">إشعار</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>24 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-2" class="msg-link">إيداع راتب شهري</a></td>
+              <td><span class="badge badge-in">وارد</span></td>
+              <td><strong>+15,000.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>23 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-3" class="msg-link">تنبيه أمني: تسجيل دخول جديد من متصفح Chrome</a></td>
+              <td><span class="badge badge-out">تنبيه</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>22 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-4" class="msg-link">رسالة: كشف الحساب الشهري جاهز للتحميل</a></td>
+              <td><span class="badge badge-in">رسالة</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>21 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-5" class="msg-link">استرداد نقدي (كاش باك) على مشتريات الشهر</a></td>
+              <td><span class="badge badge-in">وارد</span></td>
+              <td><strong>+250.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>20 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-6" class="msg-link">سداد فاتورة كهرباء</a></td>
+              <td><span class="badge badge-out">صادر</span></td>
+              <td><strong>-450.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>19 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-7" class="msg-link">رسالة: تذكير بموعد سداد قسط البطاقة الائتمانية</a></td>
+              <td><span class="badge badge-out">تذكير</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>18 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-8" class="msg-link">عرض: استرداد نقدي 10% على المشتريات الأونلاين</a></td>
+              <td><span class="badge badge-in">عرض</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>17 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-9" class="msg-link">سحب نقدي من ماكينة ATM فرع الدقي</a></td>
+              <td><span class="badge badge-out">صادر</span></td>
+              <td><strong>-2,000.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>16 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-10" class="msg-link">رسالة: تم ربط بطاقتك بنجاح مع تطبيق Apple Pay</a></td>
+              <td><span class="badge badge-in">إشعار</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>15 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-11" class="msg-link">تحويل لصديق عبر إنستا باي</a></td>
+              <td><span class="badge badge-out">صادر</span></td>
+              <td><strong>-1,200.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>14 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-12" class="msg-link">إيداع نقدي عبر ماكينة الصراف الآلي</a></td>
+              <td><span class="badge badge-in">وارد</span></td>
+              <td><strong>+3,500.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>12 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-13" class="msg-link">مشتريات سوبر ماركت بالبطاقة البلاتينية</a></td>
+              <td><span class="badge badge-out">صادر</span></td>
+              <td><strong>-850.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>10 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-14" class="msg-link">رسالة: تم رفع الحد اليومي للمشتريات الدولية</a></td>
+              <td><span class="badge badge-in">تحديث</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>08 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-15" class="msg-link">سداد فاتورة الغاز الطبيعي إلكترونياً</a></td>
+              <td><span class="badge badge-out">صادر</span></td>
+              <td><strong>-180.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>07 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-16" class="msg-link">رسالة: نقاط مكافآتك وصلت إلى 5,000 نقطة جاهزة للاستبدال</a></td>
+              <td><span class="badge badge-in">مكافآت</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>05 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-17" class="msg-link">سداد فاتورة الإنترنت المنزلي</a></td>
+              <td><span class="badge badge-out">صادر</span></td>
+              <td><strong>-310.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>03 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-18" class="msg-link">اشتراك شهري في خدمات البث والترفيه</a></td>
+              <td><span class="badge badge-out">صادر</span></td>
+              <td><strong>-120.00 ج.م</strong></td>
+            </tr>
+            <tr>
+              <td>02 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-19" class="msg-link">رسالة: تم تحديث بيانات الهوية الشخصية بنجاح</a></td>
+              <td><span class="badge badge-in">إشعار</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+            <tr>
+              <td>01 ديسمبر 2026</td>
+              <td><a href="./racsel.html#رسالة-20" class="msg-link">رسالة: تحديث شروط الاستخدام وسياسة الخصوصية</a></td>
+              <td><span class="badge badge-in">إدارة</span></td>
+              <td><strong>--</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+</body>
+
+</html>
