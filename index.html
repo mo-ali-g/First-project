@@ -1,4 +1,4 @@
-﻿﻿<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 
 <head>
@@ -14,14 +14,14 @@
   <header>
     <nav>
       <form id="ar_en">
-        <button type="button" id="ar">عربي</button>
-        <button type="button" id="en">إنجليزي</button>
+        <button type="button" id="wqee" aria-label="تبديل الوضع الليلي والنهاري">🌑ليلي </button>
+        <button type="button" id="theme-toggle" aria-label="تبديل الوضع الليلي والنهاري">☀️ نهاري</button>
       </form>
     </nav>
   </header>
 
   <!-- الواجهة الرئيسية (Hero Section) -->
-  <section class="hero">
+  <section class="hero" id="qe">
     <div class="hero-container">
       <div class="hero-content hero-summary">
         <span class="hero-tag">&lt;/ محمد علي &gt;</span>
@@ -78,7 +78,24 @@
       </div>
     </div>
   </section>
-  <h2 id="services"></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h1 id="goals">أهدافي</h1>
+  <div id="goals-container"></div>
+
+<br><br><br><br><br><br>
+
+
 
 
 
@@ -87,9 +104,17 @@
     <div class="certificates-header">
       <span class="certificates-badge">🏆 شهاداتي وإنجازاتي</span>
     <h1><strong class="tech-glow" >  الشهادات التي حصلت عليها</strong></h1>
-      <p>مجموعة من الشهادات المعتمدة التي توثّق رحلتي وتطوري المستمر في عالم البرمجة وتطوير الويب</p>
+
+    <p>مجموعة من الشهادات المعتمدة التي توثّق رحلتي وتطوري المستمر في عالم البرمجة وتطوير الويب</p>
     </div>
 
+
+
+
+
+
+
+    
     <div class="certificates-grid">
       <a  id="wqew" href="./support_mony_index_pdf/1792940879_Certificate - 14879 - Mohamed Ali Gamal.pdf"
         target="_blank" rel="noopener noreferrer">
@@ -100,13 +125,15 @@
           <span class="certificate-tag">شهادة معتمدة • PDF</span>
           <h3>شهادة إنجاز رسمية</h3>
           <p>شهادة تقدير وإنجاز باسم محمد علي جمال — اضغط هنا لفتح الشهادة والاطلاع عليها.</p>
+        <h3 style="color: #ffb700;">Python</h3>
         </div>
-        <span class="certificate-action" id="qwe2" >
+        <span class="certificate-action" id="qwe2" style="color: #ffffff;" >
           عرض الشهادة
           <i class="fa-solid fa-arrow-up-right-from-square"></i>
         </span>
       </a>
 
+      
       <a class="certificate-card" href="./support_mony_index_pdf/0c955ca7-c3a1-4396-85f8-f28bdbbe1c15.pdf"
         target="_blank" rel="noopener noreferrer">
         <div class="certificate-icon cyan">
@@ -116,21 +143,50 @@
           <span class="certificate-tag">شهادة تقييم • PDF</span>
           <h3>شهادة تقييمية</h3>
           <p>شهادة تقييم شاملة للمهارات والأداء — اضغط هنا لفتح ملف الشهادة والاطلاع عليها.</p>
+<h3 style="color: #00c2ff;">شهادة تقييمية</h3>
+        </div>
+        <span style="color: white;" class="certificate-action">
+          عرض الشهادة
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+      </a>
+      <a class="certificate-card purple-card" >
+        <div class="certificate-icon purple">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="certificate-body">
+          <span class="c">شهادة معتمدة • PDF</span>
+          <h3>شهادة إنجاز رسمية</h3>
+          <p>شهادة تقدير وإنجاز باسم محمد علي جمال — اضغط هنا لفتح الشهادة والاطلاع عليها.</p>
+       <h1 style="color: #8400ff;">html</h3>
         </div>
         <span class="certificate-action">
           عرض الشهادة
           <i class="fa-solid fa-arrow-up-right-from-square"></i>
         </span>
       </a>
+
     </div>
+
   </section>
+  <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 
 
 
   <!-- قسم الخدمات (Services) -->
-  <section class="services">
+  <section id="services" class="services">
     <div class="services-badge">ما الذي أقدمه</div>
 
     <div class="services-container">
@@ -291,7 +347,7 @@
         ذهبية</button></a>
   </div>
 
-  <hr style="background-color: rgba(255, 255, 255, 0);">
+  <hr style="background-color: 172a(20, 20, 255, 0);">
 
   <!-- قسم تواصل معي (Contact) -->
   <section id="contact" class="section">
@@ -305,11 +361,11 @@
       <div class="contact-grid">
         <!-- نموذج الإرسال -->
         <div class="card">
-          <form id="saa" action="./support_mony_index_pdf/submit.html">
             <div class="form-group">
               <label for="y">اسمك <span>*</span></label>
               <input type="text" name="y" id="y" placeholder="اسمك" required>
             </div>
+
             <div class="form-group">
               <label for="e">إيميلك <span>*</span></label>
               <input type="email" name="e" id="e" placeholder="example@example.com" required>
@@ -318,26 +374,27 @@
               <label for="vddd">الرسالة <span>*</span></label>
               <textarea name="vddd" id="vddd" placeholder="أخبرني عن ..." required></textarea>
             </div>
-            <button type="submit" id="hd" class="btn-submit">إرسال الرسالة</button>
-          </form>
+            <button type="reset" id="hd" class="btn-submit">إرسال الرسالة</button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- القائمة العائمة -->
   <div class="floating-menu">
+ <h2 id="www"></h2>  
     <div class="sss">
       <a href="#home">الرئيسية</a>
-      <a href="#services">خدماتي</a>
+      <a href="#goals">أهدافي</a>
       <a href="#s">شهاداتي</a>
-      <a href="#money">شراء</a>
+
+      <a href="#services">خدماتي</a>
       <a href="#projects">أعمالي</a>
+      <a href="#money">شراء</a>
       <a href="#contact">تواصل معي</a>
       <a href="./support_mony_index_pdf/Support.html">الدعم الفني</a>
       <a href="https://alidevhub.com" target="_blank" rel="noopener noreferrer">موقع علي</a>
     </div>
-    <a class="back-to-top">
+    <a href="#home" class="back-to-top">
       <img src="https://outletlamper.dk/cdn/shop/files/Robot-1.png?v=1774437842" alt="القائمة السريعة">
     </a>
   </div>
