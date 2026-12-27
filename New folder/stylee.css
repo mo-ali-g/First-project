@@ -142,7 +142,8 @@ margin-top: 30PX;
   transition: border-color 0.2s ease;
 }
 
-#apps-menu {
+#apps-menu,
+.apps-menu {
   margin: auto;
   min-width: 300px;
   max-width: 90vw;
@@ -155,6 +156,42 @@ margin-top: 30PX;
   font-size: 20px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
 }
+
+.apps-menu h2 {
+  margin-bottom: 12px;
+}
+
+.live-tag {
+  display: inline-block;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.login-btn {
+  display: inline-block;
+  margin-top: 18px;
+  background-color: #0000ff;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.login-btn:hover {
+  background-color: #0202aa;
+}
+
+.login-btn:active {
+  background-color: #000000;
+}
+
 .tv1 {
   display: block;
   background: linear-gradient(135deg, #262629, #18181b);
