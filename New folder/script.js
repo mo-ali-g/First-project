@@ -4,12 +4,12 @@ let my_last = ["بات مان", "نيمو", "نروتو", "سبنج بوب", "ا
 
 let q = document.getElementById("q");
 
-    q.onclick = function () {
-        let inp = document.querySelector("#eee").value;
-        if (my_last.includes(inp)) {
-            alert(`موجود: ${inp}`);
-        } else {
-            alert(`مش موجود ${inp}`);
-        }
-    };
+q.onclick = function () {
+    let inp = document.querySelector("#eee").value;
+    if (my_last.includes(inp)) {
+        alert(`موجود: ${inp}`);
+    } else {
+        alert(`مش موجود ${inp}`);
+    }
+};
 
