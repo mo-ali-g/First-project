@@ -13,10 +13,10 @@
       max-width: 1200px;
       margin: 120px auto 0;
     }
-
     .section-header {
       display: flex;
       justify-content: space-between;
+      
     }
 
 
@@ -25,9 +25,9 @@
       gap: 15px;
       font-size: 30px;
     }
-
-
-    /* Movies Grid */
+::-webkit-scrollbar {
+  display: none;
+} 
     .movies-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -143,7 +143,7 @@ margin-top: 30PX;
 }
 
 #apps-menu,
-.apps-menu {
+.apps-menu{
   margin: auto;
   min-width: 300px;
   max-width: 90vw;
@@ -224,26 +224,11 @@ margin-top: 30PX;
   cursor: pointer;
 }
 
-.signin-btn {
-  background-color: #ff5b79;
-  color: #ffffff;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 700;
-  padding: 24px 11px 11px 11px;
-  border-radius: 6px;
-  transition: background-color 0.2s ease;
-}
 #w{background-color: #ff00f2;  padding: 10px; text-decoration: none;  color: #000; border-radius: 3px; }
 #w:hover{background-color: #ff49f6 ;} 
 #w:active{ color: white; background-color: #000000 ;} 
 
 
-
-
-.signin-btn:hover {
-  background-color: #e84866;
-}
 body {
   background-image:
     linear-gradient(to bottom left, rgba(255, 0, 25, 0.9) 0%, transparent 722px),
@@ -252,12 +237,7 @@ body {
   background-color: #d93848;
 }
 
-@media (max-width: 600px) {
-  .movies-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
-  }
-}
+@media (max-width: 600px) {.movies-grid {grid-template-columns: repeat(2, 1fr);gap: 14px;}}
 #btn{background-color: #0000ff; color: white; padding: 20px; border: none; border-radius: 10px;}
 #btn:hover{background-color:#0202aa ;}
 #btn:active{background-color: #000;}
